@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="UIBase">
+    <Position X="2.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAAkgAAAAACAUMgAgAAAEoAAAIAAAAgAAAAAAA=</HashCode>
+      <FileName>Ketchup\UIBase.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UICanvas">
+    <Position X="2.75" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAACACAUMAAAAAAAAAAAAAAAAgCAQAAAA=</HashCode>
+      <FileName>Ketchup\UICanvas.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UIWidget">
+    <Position X="4.75" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgEGAGAEMAAgAAAAAAIgAAAEEgAAAAAAA=</HashCode>
+      <FileName>Ketchup\UIWidget.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Scene">
+    <Position X="0.5" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAYAECAAAAAAAgAggABEACAAQAQBAACAAgBiwUACAgQ=</HashCode>
+      <FileName>Ketchup\Scene.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="p_canvas" />
+    </ShowAsAssociation>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

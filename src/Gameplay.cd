@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Comment CommentText="PressNotes are triggered and graded when their lane's key is pressed down.">
+    <Position X="0.5" Y="7.419" Height="0.75" Width="1.558" />
+  </Comment>
+  <Comment CommentText="ReleaseNotes are like PressNotes, but they are triggered with a key release.&#xD;&#xA;&#xD;&#xA;They must be connected to a PressNote to create a visually cohesive Hold note, where the player presses at the beginning note and holds until the end note.">
+    <Position X="3.85" Y="5.563" Height="3.012" Width="1.464" />
+  </Comment>
+  <Comment CommentText="Each lane is registered for inputs for its respective key.&#xD;&#xA;&#xD;&#xA;When the player presses or releases the key, the lane checks if a note is coming up, then passes its input to the upcoming note. The lane is also responsible for moving the closest upcoming notes according to the SongPlayer's current time.&#xD;&#xA;">
+    <Position X="7.74" Y="0.539" Height="2.602" Width="1.7" />
+  </Comment>
+  <Comment CommentText="When a note is triggered by its lane, it will calculate the difference between its intended trigger time and the current time.&#xD;&#xA;&#xD;&#xA;It then sends this error value to the score manager to be graded.">
+    <Position X="2.128" Y="0.512" Height="1.672" Width="1.7" />
+  </Comment>
+  <Comment CommentText="(See Timing.cd)">
+    <Position X="2.145" Y="2.271" Height="0.295" Width="1.672" />
+  </Comment>
+  <Comment CommentText="When the time in SongPlayer is updated at the top of the frame, the SongPlayer will execute its SongFinishedBehavior if the song is over.&#xD;&#xA;&#xD;&#xA;This behavior can trigger the transition to the score report scene.">
+    <Position X="12.281" Y="2.552" Height="2.333" Width="1.419" />
+  </Comment>
+  <Class Name="Note">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AhAAAAAAAIEAggAAAAAgAAAAAgCAAAAgQAEgABEAAgI=</HashCode>
+      <FileName>Beat\Note.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PressNote">
+    <Position X="0.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAACAAAAAAAAAAAQAAAAAAAAAQAAgAAAAAAA=</HashCode>
+      <FileName>Beat\PressNote.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ReleaseNote">
+    <Position X="2.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAgIAAAAAAAAAAACAAAAgAAAgBBABYgA=</HashCode>
+      <FileName>Beat\ReleaseNote.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Lane">
+    <Position X="6" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIwCEAAAIAAMggEAAAAAAQAIIhAAYEAAARIgBBBAFgA=</HashCode>
+      <FileName>Beat\Lane.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SongPlayer">
+    <Position X="10.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQQiAAGAAAAAAYAAAAACEAAAAiAAAACAhAAgACAACgQ=</HashCode>
+      <FileName>Beat\SongPlayer.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="p_finish" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="SongFinishedBehavior">
+    <Position X="12.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAQAAAAAAAAAAgAAAAAAAQAgAAAAAAA=</HashCode>
+      <FileName>Beat\SongFinishedBehavior.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

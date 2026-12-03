@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="GameObject" Collapsed="true">
+    <Position X="7.25" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAgAAAAAAAAEABAAIAAEAgAAAAQAABAgBUIAAgA=</HashCode>
+      <FileName>Ketchup\GameObject.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inputable">
+    <Position X="7.25" Y="0.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Nested Types" Collapsed="false" />
+    </Compartments>
+    <NestedTypes>
+      <Struct Name="Inputable::RegistrationData">
+        <TypeIdentifier>
+          <NewMemberFileName>Ketchup\Inputable.h</NewMemberFileName>
+        </TypeIdentifier>
+      </Struct>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AQIAAAgAAAIAAAAEAAAAIAAAAAAABAEAAAAgAFBAAAA=</HashCode>
+      <FileName>Ketchup\Inputable.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="InputableManager">
+    <Position X="3.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAgAAABAAAAAAgAAAAAAAAABAAAAAAAgAABAAAA=</HashCode>
+      <FileName>Ketchup\InputableManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KeyListener">
+    <Position X="5.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEoQAAAAAAAAAAAYAAAACgAABIAAAAAAgAAAAAAA=</HashCode>
+      <FileName>Ketchup\KeyListener.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Scene">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAYAEAAAAAAAAgAAgAAAAAAAQAQBAACAAgAiAEAAAiA=</HashCode>
+      <FileName>Ketchup\Scene.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="InputMgr" />
+      <Field Name="RegBroker" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="RegistrationBroker">
+    <Position X="0.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAEAAAAEAAAAAAAAAAAAAAAAAAACAAAAAgAAAABAA=</HashCode>
+      <FileName>Ketchup\RegistrationBroker.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="InputRegistrationCommand">
+    <Position X="2.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAAAIABQAAAAACQAAAAAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>Ketchup\InputRegistrationCommand.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="InputDeregistrationCommand">
+    <Position X="4.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAAIIAAQAAgAACAAAAAAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>Ketchup\InputDeregistrationCommand.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Drawable" Collapsed="true">
+    <Position X="11.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQACAAgAAAAAAgAEAAAAJAAEAACAAAUAgAAgBEAAAAA=</HashCode>
+      <FileName>Ketchup\Drawable.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GameObject" Collapsed="true">
+    <Position X="13.5" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAgAAAAAkAAAAAABAAAAAEAgAAAAAAAAAgBQIAAgA=</HashCode>
+      <FileName>Ketchup\GameObject.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Updatable" Collapsed="true">
+    <Position X="13.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQQAAAgCAAAAAAAEAAAAIAAEAAAAAAUEABAgBEAAAAA=</HashCode>
+      <FileName>Ketchup\Updatable.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Entity">
+    <Position X="13.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAAIAAAAAAAAAABAAAAAACAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>User\Entity.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="m_transform" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Transform">
+    <Position X="15.5" Y="3.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AYACAAAAACAACCEAACABAAwAAAAAAAAQIAAhAgAAAIA=</HashCode>
+      <FileName>User\Transform.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inputable" Collapsed="true">
+    <Position X="15.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQIAAAgAAAIAAAAEAAAAIAAAAAAABAEABACgAFBAAAA=</HashCode>
+      <FileName>Ketchup\Inputable.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Scene">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <AssociationLine Name="UpdateMgr" Type="UpdatableManager" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="2" Y="2.134" />
+        <Point X="7.25" Y="2.134" />
+        <Point X="7.25" Y="3.5" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="DrawMgr" Type="DrawableManager" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="2" Y="1.226" />
+        <Point X="9" Y="1.226" />
+        <Point X="9" Y="3.5" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="InputMgr" Type="InputableManager" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="2" Y="2.799" />
+        <Point X="5.5" Y="2.799" />
+        <Point X="5.5" Y="3.5" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>gAYAECAAAAAAAgAggABEACAAQAQBAACAAgBiwUACAgQ=</HashCode>
+      <FileName>Ketchup\Scene.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="UpdateMgr" />
+      <Field Name="DrawMgr" />
+      <Field Name="InputMgr" />
+      <Field Name="CollisionMgr" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="InputableManager">
+    <Position X="4.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAgAAABAAAAAAgAAAAAAAAABAAAAAAAgAABAAAA=</HashCode>
+      <FileName>Ketchup\InputableManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UpdatableManager">
+    <Position X="6.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAAAAAAAAAgAAEAAAAgABAAAAAAAgAAAAAAI=</HashCode>
+      <FileName>Ketchup\UpdatableManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DrawableManager">
+    <Position X="8.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAAAAAAAAAgAAAABAAAABAAAAAAAwAAAAAAI=</HashCode>
+      <FileName>Ketchup\DrawableManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Collidable" Collapsed="true">
+    <Position X="17" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BQAAAAoAAAEAIACEIAACKAEEAAAAAgUBACAgJEAAAAA=</HashCode>
+      <FileName>Ketchup\Collidable.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionManager">
+    <Position X="3" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAEAAAgAAIQAAAAAAQAAAAAAABwAAAAQAgoAKAAAQ=</HashCode>
+      <FileName>Ketchup\CollisionManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

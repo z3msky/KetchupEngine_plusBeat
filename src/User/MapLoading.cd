@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Comment CommentText="The MidiReader processes the map's lanes.mid, and sends the notes to an arbitrary amount of Lanes, which are added with AddLane().&#xD;&#xA;&#xD;&#xA;The scene should pass its mapName string to the MidiReader, so it can locate the correct lanes.mid file">
+    <Position X="8.229" Y="0.552" Height="2.281" Width="1.7" />
+  </Comment>
+  <Comment CommentText="When a MusicScene is created, it is given a mapName string, which is the name of the desired map's subdirectory in Assets/Maps.&#xD;&#xA;&#xD;&#xA;All other map loading behavior depends on the mapName specified on MusicScene creation.">
+    <Position X="4.167" Y="0.5" Height="1.917" Width="1.7" />
+  </Comment>
+  <Comment CommentText="The SongPlayer loads a song from a path. The MusicScene will use its mapName (map subdirectory) to build a path to song.wav, and pass the path into SongPlayer to load audio.">
+    <Position X="13.146" Y="0.531" Height="3.354" Width="1.71" />
+  </Comment>
+  <Comment CommentText="When the SongSelectorItem Execute() is called, a new MusicScene is created with the Metadata's mapName and sent to the SceneManager.">
+    <Position X="0.5" Y="3.292" Height="1.667" Width="1.46" />
+  </Comment>
+  <Class Name="MidiReader">
+    <Position X="8.25" Y="3" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQACAIAAAAAAAAAAIAAAAAAAAAAAAAgAAAQAAA=</HashCode>
+      <FileName>Beat\MidiReader.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Lane">
+    <Position X="6.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIwCEAAAIAAMggEAAAAAAQAIIhAAYEAAARIgBBBAFgA=</HashCode>
+      <FileName>Beat\Lane.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MusicScene">
+    <Position X="2.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAogAAMAAACAgAAAQAAAAAQAABAAQAABAAhiAAAEIAA=</HashCode>
+      <FileName>User\MusicScene.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SongPlayer">
+    <Position X="11.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQQiAAGAAAAAAYAAAAACEAAAAiAAAACghAAgACAACgQ=</HashCode>
+      <FileName>Beat\SongPlayer.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SongSelectorItem">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAABUAAAAACAAAAAAAAAAAAABgAAAAIAA=</HashCode>
+      <FileName>Beat\SongSelectorItem.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

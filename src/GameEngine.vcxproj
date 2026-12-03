@@ -1,0 +1,615 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{3167A812-5D2C-4EE9-ACFD-F0E959384755}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>spinnycube</RootNamespace>
+    <ProjectName>GameEngine</ProjectName>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <IncludePath>$(SolutionDir)/src/Beat;$(SolutionDir)\dist\midifile\include;$(SolutionDir)\dist\irrKlang\include;$(SolutionDir)include;$(SolutionDir)extern\glfw-2.7.6\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)\dist\midifile\lib;$(SolutionDir)\dist\irrKlang\lib;$(SolutionDir)lib;$(LibraryPath)</LibraryPath>
+    <TargetName>$(ProjectName)_Debug</TargetName>
+    <OutDir>$(ProjectDir)$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+    <GenerateManifest>false</GenerateManifest>
+    <EnableManagedIncrementalBuild>true</EnableManagedIncrementalBuild>
+    <SourcePath>$(SolutionDir)/src/Beat;$(VC_SourcePath);</SourcePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <IncludePath>$(SolutionDir)/src/Beat;$(SolutionDir)include;$(SolutionDir)extern\glfw-2.7.6\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)lib;$(LibraryPath)</LibraryPath>
+    <OutDir>$(SolutionDir)bin\</OutDir>
+    <IntDir>$(ProjectName)_$(Configuration)\</IntDir>
+    <SourcePath>$(SolutionDir)/src/Beat;$(VC_SourcePath);</SourcePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level4</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WINDOWS_TARGET_PLATFORM="$(TargetPlatformVersion)";MEMORY_LOGS_DIR=R"($(SolutionDir))";WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)dist\MemTracker;$(SolutionDir)dist\Math\include;$(SolutionDir)dist\SB6\include;$(SolutionDir)dist\GLFW\include;$(SolutionDir)dist\File\include;$(SolutionDir)dist\AzulCore\include;$(SolutionDir)src\Ketchup;$(SolutionDir)src\User</AdditionalIncludeDirectories>
+      <ProgramDataBaseFileName>$(IntDir)vc$(PlatformToolsetVersion).pdb</ProgramDataBaseFileName>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <StringPooling>false</StringPooling>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <SDLCheck>
+      </SDLCheck>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <EnableParallelCodeGeneration>false</EnableParallelCodeGeneration>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <OpenMPSupport>false</OpenMPSupport>
+      <UseUnicodeForAssemblerListing>false</UseUnicodeForAssemblerListing>
+      <DisableSpecificWarnings>
+      </DisableSpecificWarnings>
+      <ForcedIncludeFiles>"Framework.h"</ForcedIncludeFiles>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreAllDefaultLibraries>
+      </IgnoreAllDefaultLibraries>
+      <IgnoreSpecificDefaultLibraries>MSVCRTD.lib</IgnoreSpecificDefaultLibraries>
+      <ShowProgress>NotSet</ShowProgress>
+      <LinkStatus>
+      </LinkStatus>
+      <TreatLinkerWarningAsErrors>true</TreatLinkerWarningAsErrors>
+      <AdditionalDependencies>midifile.lib;irrKlang.lib;xmllite.lib;shlwapi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)dist\MemTracker;$(SolutionDir)dist\Math\include;$(SolutionDir)dist\SB6\include;$(SolutionDir)dist\GLFW\include;$(SolutionDir)dist\File\include;$(SolutionDir)dist\AzulCore\include;$(SolutionDir)src\Ketchup;$(SolutionDir)src\User</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\dist\AzulCore\include\AzulCore.h" />
+    <ClInclude Include="..\dist\AzulCore\include\AzulFileHdr.h" />
+    <ClInclude Include="..\dist\AzulCore\include\AzulHelper.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Camera.h" />
+    <ClInclude Include="..\dist\AzulCore\include\DebugOut.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Engine.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GpuVertTypes.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_ColorByPosition.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_ColorNoTexture.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_ColorNoTextureLight.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_Sprite.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_SpriteBox.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_TextureFlat.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_TextureLight.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_WireframeAutoColor.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_WireframeConstantColor.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Image.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Keyboard.h" />
+    <ClInclude Include="..\dist\AzulCore\include\LibrarySetup.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Model.h" />
+    <ClInclude Include="..\dist\AzulCore\include\ModelTools.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Mouse.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Rect.h" />
+    <ClInclude Include="..\dist\AzulCore\include\ShaderObject.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Texture.h" />
+    <ClInclude Include="..\dist\AzulCore\include\TextureTGA.h" />
+    <ClInclude Include="..\dist\File\include\File.h" />
+    <ClInclude Include="..\dist\GLFW\include\GL\glfw.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_ESoundEngineOptions.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_ESoundOutputDrivers.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_EStreamModes.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_IAudioRecorder.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_IAudioStream.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_IAudioStreamLoader.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_IFileFactory.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_IFileReader.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_IRefCounted.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_irrKlangTypes.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_ISound.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_ISoundDeviceList.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_ISoundEffectControl.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_ISoundEngine.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_ISoundMixedOutputReceiver.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_ISoundSource.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_ISoundStopEventReceiver.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_IVirtualRefCounted.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_SAudioStreamFormat.h" />
+    <ClInclude Include="..\dist\irrKlang\include\ik_vec3d.h" />
+    <ClInclude Include="..\dist\irrKlang\include\irrKlang.h" />
+    <ClInclude Include="..\dist\Math\include\Align16.h" />
+    <ClInclude Include="..\dist\Math\include\Constants.h" />
+    <ClInclude Include="..\dist\Math\include\Enum.h" />
+    <ClInclude Include="..\dist\Math\include\MathApp.h" />
+    <ClInclude Include="..\dist\Math\include\MathEngine.h" />
+    <ClInclude Include="..\dist\Math\include\Matrix.h" />
+    <ClInclude Include="..\dist\Math\include\Quat.h" />
+    <ClInclude Include="..\dist\Math\include\QuatApp.h" />
+    <ClInclude Include="..\dist\Math\include\Util.h" />
+    <ClInclude Include="..\dist\Math\include\Vect.h" />
+    <ClInclude Include="..\dist\Math\include\VectApp.h" />
+    <ClInclude Include="..\dist\MemTracker\Framework.h" />
+    <ClInclude Include="..\dist\MemTracker\ProjectSettings.h" />
+    <ClInclude Include="..\dist\midifile\include\Binasc.h" />
+    <ClInclude Include="..\dist\midifile\include\MidiEvent.h" />
+    <ClInclude Include="..\dist\midifile\include\MidiEventList.h" />
+    <ClInclude Include="..\dist\midifile\include\MidiFile.h" />
+    <ClInclude Include="..\dist\midifile\include\MidiMessage.h" />
+    <ClInclude Include="..\dist\midifile\include\Options.h" />
+    <ClInclude Include="..\dist\SB6\include\arcball.h" />
+    <ClInclude Include="..\dist\SB6\include\GL\gl3w.h" />
+    <ClInclude Include="..\dist\SB6\include\GL\glcorearb.h" />
+    <ClInclude Include="..\dist\SB6\include\GL\glext.h" />
+    <ClInclude Include="..\dist\SB6\include\GL\glxext.h" />
+    <ClInclude Include="..\dist\SB6\include\GL\wglext.h" />
+    <ClInclude Include="..\dist\SB6\include\object.h" />
+    <ClInclude Include="..\dist\SB6\include\sb6.h" />
+    <ClInclude Include="..\dist\SB6\include\sb6ext.h" />
+    <ClInclude Include="..\dist\SB6\include\sb6ktx.h" />
+    <ClInclude Include="..\dist\SB6\include\sb6mfile.h" />
+    <ClInclude Include="..\dist\SB6\include\shader.h" />
+    <ClInclude Include="..\dist\SB6\include\vmath.h" />
+    <ClInclude Include="BattleGameSettings.h" />
+    <ClInclude Include="BattleScene.h" />
+    <ClInclude Include="Beat\GameReportScene.h" />
+    <ClInclude Include="Beat\GameSongFinishedBehavior.h" />
+    <ClInclude Include="Beat\Lane.h" />
+    <ClInclude Include="Beat\LaneAttorney.h" />
+    <ClInclude Include="Beat\MetaDisplay.h" />
+    <ClInclude Include="Beat\MidiReader.h" />
+    <ClInclude Include="Beat\MusicConstant.h" />
+    <ClInclude Include="Beat\MusicGameSettings.h" />
+    <ClInclude Include="Beat\MusicScoreManager.h" />
+    <ClInclude Include="Beat\Note.h" />
+    <ClInclude Include="Beat\PlaythroughData.h" />
+    <ClInclude Include="Beat\PressNote.h" />
+    <ClInclude Include="Beat\ReleaseNote.h" />
+    <ClInclude Include="Beat\ReportScene.h" />
+    <ClInclude Include="Beat\ScoreReport.h" />
+    <ClInclude Include="Beat\SongFinishedBehavior.h" />
+    <ClInclude Include="Beat\SongLibrary.h" />
+    <ClInclude Include="Beat\SongMetadata.h" />
+    <ClInclude Include="Beat\SongPlayer.h" />
+    <ClInclude Include="Beat\SongSelectorItem.h" />
+    <ClInclude Include="Ketchup\AABB.h" />
+    <ClInclude Include="Ketchup\AlarmAttorney.h" />
+    <ClInclude Include="Ketchup\AlarmManager.h" />
+    <ClInclude Include="Ketchup\AlarmDeregistrationCommand.h" />
+    <ClInclude Include="Ketchup\AlarmRegistrationCommand.h" />
+    <ClInclude Include="Ketchup\BBox.h" />
+    <ClInclude Include="Ketchup\GoBackSign.h" />
+    <ClInclude Include="Ketchup\Paused.h" />
+    <ClInclude Include="Ketchup\PauseMenu.h" />
+    <ClInclude Include="Ketchup\PauseMode.h" />
+    <ClInclude Include="Ketchup\RotatingSkybox.h" />
+    <ClInclude Include="Ketchup\SATAxes.h" />
+    <ClInclude Include="Ketchup\SceneSelectorItem.h" />
+    <ClInclude Include="Ketchup\SelectorList.h" />
+    <ClInclude Include="Ketchup\SelectorListItem.h" />
+    <ClInclude Include="Ketchup\SpriteDisplay.h" />
+    <ClInclude Include="Ketchup\UIBase.h" />
+    <ClInclude Include="Ketchup\UICanvas.h" />
+    <ClInclude Include="Ketchup\CollisionDispatcherTerrain.h" />
+    <ClInclude Include="Ketchup\CollisionTestTerrainCommand.h" />
+    <ClInclude Include="Ketchup\Line.h" />
+    <ClInclude Include="Ketchup\NullTerrain.h" />
+    <ClInclude Include="Ketchup\OBB.h" />
+    <ClInclude Include="Ketchup\BSphere.h" />
+    <ClInclude Include="Ketchup\Collidable.h" />
+    <ClInclude Include="Ketchup\CollidableAttorney.h" />
+    <ClInclude Include="Ketchup\CollidableGroup.h" />
+    <ClInclude Include="Ketchup\CollidableGroupAttorney.h" />
+    <ClInclude Include="Ketchup\CollisionDeregistrationCommand.h" />
+    <ClInclude Include="Ketchup\CollisionDispatcher.h" />
+    <ClInclude Include="Ketchup\CollisionDispatcherBase.h" />
+    <ClInclude Include="Ketchup\CollisionManager.h" />
+    <ClInclude Include="Ketchup\CollisionRegistrationCommand.h" />
+    <ClInclude Include="Ketchup\CollisionTestCommand.h" />
+    <ClInclude Include="Ketchup\CollisionTestPairCommand.h" />
+    <ClInclude Include="Ketchup\CollisionTestSelfCommand.h" />
+    <ClInclude Include="Ketchup\CollisionVolume.h" />
+    <ClInclude Include="Ketchup\CollisionVolumeAttorney.h" />
+    <ClInclude Include="Ketchup\Colors.h" />
+    <ClInclude Include="Ketchup\Command.h" />
+    <ClInclude Include="Ketchup\DefaultSceneUpdate.h" />
+    <ClInclude Include="Ketchup\CameraManager.h" />
+    <ClInclude Include="Ketchup\Drawable.h" />
+    <ClInclude Include="Ketchup\DrawableAttorney.h" />
+    <ClInclude Include="Ketchup\DrawableManager.h" />
+    <ClInclude Include="Ketchup\DrawDeregistrationCommand.h" />
+    <ClInclude Include="Ketchup\DrawRegistrationCommand.h" />
+    <ClInclude Include="Ketchup\EngineSettings.h" />
+    <ClInclude Include="Ketchup\EngineSettingsAttorney.h" />
+    <ClInclude Include="Ketchup\FontManager.h" />
+    <ClInclude Include="Ketchup\FontManagerAttorney.h" />
+    <ClInclude Include="Ketchup\FreezeTime.h" />
+    <ClInclude Include="Ketchup\GameObject.h" />
+    <ClInclude Include="Ketchup\GameObjectAttorney.h" />
+    <ClInclude Include="Ketchup\GameObjectDeregistrationCommand.h" />
+    <ClInclude Include="Ketchup\GameObjectRegistrationCommand.h" />
+    <ClInclude Include="Ketchup\Alarm.h" />
+    <ClInclude Include="Ketchup\HUD.h" />
+    <ClInclude Include="Ketchup\ImageManager.h" />
+    <ClInclude Include="Ketchup\ImageManagerAttorney.h" />
+    <ClInclude Include="Ketchup\Inputable.h" />
+    <ClInclude Include="Ketchup\InputableAttorney.h" />
+    <ClInclude Include="Ketchup\InputableManager.h" />
+    <ClInclude Include="Ketchup\InputDeregistrationCommand.h" />
+    <ClInclude Include="Ketchup\InputKey.h" />
+    <ClInclude Include="Ketchup\InputRegistrationCommand.h" />
+    <ClInclude Include="Ketchup\Ketchup.h" />
+    <ClInclude Include="Ketchup\KetchupAttorney.h" />
+    <ClInclude Include="Ketchup\KeyEvent.h" />
+    <ClInclude Include="Ketchup\KeyListener.h" />
+    <ClInclude Include="Ketchup\KMath.h" />
+    <ClInclude Include="Ketchup\KSprite.h" />
+    <ClInclude Include="Ketchup\Getting_Started.h" />
+    <ClInclude Include="Ketchup\ModelManager.h" />
+    <ClInclude Include="Ketchup\ModelManagerAttorney.h" />
+    <ClInclude Include="Ketchup\NullScene.h" />
+    <ClInclude Include="Ketchup\Plane.h" />
+    <ClInclude Include="Ketchup\SceneTerrainManager.h" />
+    <ClInclude Include="Ketchup\ShowAABBCommand.h" />
+    <ClInclude Include="Ketchup\ShowOBBCommand.h" />
+    <ClInclude Include="Ketchup\ShowPipeCommand.h" />
+    <ClInclude Include="Ketchup\SoundManager.h" />
+    <ClInclude Include="Ketchup\SoundManagerAttorney.h" />
+    <ClInclude Include="Ketchup\Terrain.h" />
+    <ClInclude Include="Ketchup\TerrainIterator.h" />
+    <ClInclude Include="Ketchup\TerrainIteratorAttorney.h" />
+    <ClInclude Include="Ketchup\TerrainManager.h" />
+    <ClInclude Include="Ketchup\TerrainManagerAttorney.h" />
+    <ClInclude Include="Ketchup\TerrainRect.h" />
+    <ClInclude Include="Ketchup\TerrainRectAttorney.h" />
+    <ClInclude Include="Ketchup\Track.h" />
+    <ClInclude Include="Ketchup\RegistrationBroker.h" />
+    <ClInclude Include="Ketchup\SceneManagerAttorney.h" />
+    <ClInclude Include="Ketchup\SceneRegistrationCommand.h" />
+    <ClInclude Include="Ketchup\RegistrationState.h" />
+    <ClInclude Include="Ketchup\Scene.h" />
+    <ClInclude Include="Ketchup\SceneAttorney.h" />
+    <ClInclude Include="Ketchup\SceneManager.h" />
+    <ClInclude Include="Ketchup\SceneUpdateStrategy.h" />
+    <ClInclude Include="Ketchup\ScreenLog.h" />
+    <ClInclude Include="Ketchup\ScreenLogAttorney.h" />
+    <ClInclude Include="Ketchup\ScreenScale.h" />
+    <ClInclude Include="Ketchup\ScreenScaleAttorney.h" />
+    <ClInclude Include="Ketchup\ShaderManager.h" />
+    <ClInclude Include="Ketchup\ShaderManagerAttorney.h" />
+    <ClInclude Include="Ketchup\ShowBSphereCommand.h" />
+    <ClInclude Include="Ketchup\ShowPointCommand.h" />
+    <ClInclude Include="Ketchup\Skybox.h" />
+    <ClInclude Include="Ketchup\SpriteFont.h" />
+    <ClInclude Include="Ketchup\SpriteString.h" />
+    <ClInclude Include="Ketchup\SwapSceneUpdate.h" />
+    <ClInclude Include="Ketchup\TextureManager.h" />
+    <ClInclude Include="Ketchup\TextureManagerAttorney.h" />
+    <ClInclude Include="Ketchup\TimeManager.h" />
+    <ClInclude Include="Ketchup\TimeManagerAttorney.h" />
+    <ClInclude Include="Ketchup\tut_gobj.h" />
+    <ClInclude Include="Ketchup\tut_input.h" />
+    <ClInclude Include="Ketchup\tut_load.h" />
+    <ClInclude Include="Ketchup\tut_scene.h" />
+    <ClInclude Include="Ketchup\tut_setting.h" />
+    <ClInclude Include="Ketchup\tut_update.h" />
+    <ClInclude Include="Ketchup\UIWidget.h" />
+    <ClInclude Include="Ketchup\Unpaused.h" />
+    <ClInclude Include="Ketchup\Updatable.h" />
+    <ClInclude Include="Ketchup\UpdatableAttorney.h" />
+    <ClInclude Include="Ketchup\UpdatableManager.h" />
+    <ClInclude Include="Ketchup\UpdateDeregistrationCommand.h" />
+    <ClInclude Include="Ketchup\UpdateRegistrationCommand.h" />
+    <ClInclude Include="Ketchup\Visualizer.h" />
+    <ClInclude Include="Ketchup\VisualizerAttorney.h" />
+    <ClInclude Include="Ketchup\VisualizerCommand.h" />
+    <ClInclude Include="Ketchup\VisualizerCommandFactory.h" />
+    <ClInclude Include="Ketchup\Wall.h" />
+    <ClInclude Include="User\AimReticle.h" />
+    <ClInclude Include="User\AimRocketBehavior.h" />
+    <ClInclude Include="User\BeatCameraBehavior.h" />
+    <ClInclude Include="User\BotFlock.h" />
+    <ClInclude Include="User\BotTankControllerBase.h" />
+    <ClInclude Include="User\CameraBehavior.h" />
+    <ClInclude Include="User\ClimbRocketBehavior.h" />
+    <ClInclude Include="User\ControlsScene.h" />
+    <ClInclude Include="User\GameSettings.h" />
+    <ClInclude Include="User\GoToControls.h" />
+    <ClInclude Include="User\GoToSongSelect.h" />
+    <ClInclude Include="User\GoToTankGame.h" />
+    <ClInclude Include="User\InputDelayAlarm.h" />
+    <ClInclude Include="User\MusicScene.h" />
+    <ClInclude Include="User\Obstacle.h" />
+    <ClInclude Include="User\PostObstacle.h" />
+    <ClInclude Include="User\SongSelectScene.h" />
+    <ClInclude Include="User\StageScene.h" />
+    <ClInclude Include="User\SceneChangeTrigger.h" />
+    <ClInclude Include="User\DamageIndicator.h" />
+    <ClInclude Include="User\DefaultBotTankController.h" />
+    <ClInclude Include="User\BasicBullet.h" />
+    <ClInclude Include="User\BasicBulletFactory.h" />
+    <ClInclude Include="User\BasicGun.h" />
+    <ClInclude Include="User\BotUpdateTick.h" />
+    <ClInclude Include="User\BulletExpireAlarm.h" />
+    <ClInclude Include="User\DemoScene.h" />
+    <ClInclude Include="User\CustomizeTankScene.h" />
+    <ClInclude Include="User\Entity.h" />
+    <ClInclude Include="User\FireGunCooldown.h" />
+    <ClInclude Include="User\FireRocketBehavior.h" />
+    <ClInclude Include="User\FlockerBotTankController.h" />
+    <ClInclude Include="User\CameraController.h" />
+    <ClInclude Include="User\FollowCameraBehavior.h" />
+    <ClInclude Include="User\Gauge.h" />
+    <ClInclude Include="User\GodCameraBehavior.h" />
+    <ClInclude Include="User\Gun.h" />
+    <ClInclude Include="User\TankCustomizer.h" />
+    <ClInclude Include="User\TankSpec.h" />
+    <ClInclude Include="User\TitleMenu.h" />
+    <ClInclude Include="User\TitleScene.h" />
+    <ClInclude Include="User\TrackBuilder.h" />
+    <ClInclude Include="User\TrackDefiner.h" />
+    <ClInclude Include="User\TrackPointAlarm.h" />
+    <ClInclude Include="User\TutorialGameSettings.h" />
+    <ClInclude Include="User\UIElement.h" />
+    <ClInclude Include="User\LookAtCameraBehavior.h" />
+    <ClInclude Include="User\PlayerTankController.h" />
+    <ClInclude Include="User\Rocket.h" />
+    <ClInclude Include="User\RocketBehavior.h" />
+    <ClInclude Include="User\RocketFactory.h" />
+    <ClInclude Include="User\RocketGun.h" />
+    <ClInclude Include="User\RotateTankController.h" />
+    <ClInclude Include="User\ScreenShaker.h" />
+    <ClInclude Include="User\Tank.h" />
+    <ClInclude Include="User\TankController.h" />
+    <ClInclude Include="User\TankMovementInput.h" />
+    <ClInclude Include="User\Team.h" />
+    <ClInclude Include="User\DemoAlarm.h" />
+    <ClInclude Include="User\Transform.h" />
+    <ClInclude Include="User\WorldPlane.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="..\dist\AzulCore\lib\AzulCore_Debug.lib" />
+    <Library Include="..\dist\File\lib\File_Debug.lib" />
+    <Library Include="..\dist\GLFW\lib\GLFW_Debug.lib" />
+    <Library Include="..\dist\irrKlang\lib\irrKlang.lib" />
+    <Library Include="..\dist\Math\lib\MathEngine_Debug.lib" />
+    <Library Include="..\dist\midifile\lib\midifile.lib" />
+    <Library Include="..\dist\SB6\lib\sb6_Debug.lib" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BattleGameSettings.cpp" />
+    <ClCompile Include="Beat\GameReportScene.cpp" />
+    <ClCompile Include="Beat\GameSongFinishedBehavior.cpp" />
+    <ClCompile Include="Beat\Lane.cpp" />
+    <ClCompile Include="Beat\MetaDisplay.cpp" />
+    <ClCompile Include="Beat\MidiReader.cpp" />
+    <ClCompile Include="Beat\MusicGameSettings.cpp" />
+    <ClCompile Include="Beat\MusicScoreManager.cpp" />
+    <ClCompile Include="Beat\Note.cpp" />
+    <ClCompile Include="Beat\PressNote.cpp" />
+    <ClCompile Include="Beat\ReleaseNote.cpp" />
+    <ClCompile Include="Beat\ReportScene.cpp" />
+    <ClCompile Include="Beat\ScoreReport.cpp" />
+    <ClCompile Include="Beat\SongLibrary.cpp" />
+    <ClCompile Include="Beat\SongMetadata.cpp" />
+    <ClCompile Include="Beat\SongPlayer.cpp" />
+    <ClCompile Include="Beat\SongSelectorItem.cpp" />
+    <ClCompile Include="Ketchup\AABB.cpp" />
+    <ClCompile Include="Ketchup\Alarm.cpp" />
+    <ClCompile Include="Ketchup\AlarmManager.cpp" />
+    <ClCompile Include="Ketchup\AlarmDeregistrationCommand.cpp" />
+    <ClCompile Include="Ketchup\AlarmRegistrationCommand.cpp" />
+    <ClCompile Include="Ketchup\GoBackSign.cpp" />
+    <ClCompile Include="Ketchup\Paused.cpp" />
+    <ClCompile Include="Ketchup\PauseMenu.cpp" />
+    <ClCompile Include="Ketchup\RotatingSkybox.cpp" />
+    <ClCompile Include="Ketchup\SceneSelectorItem.cpp" />
+    <ClCompile Include="Ketchup\SelectorList.cpp" />
+    <ClCompile Include="Ketchup\SelectorListItem.cpp" />
+    <ClCompile Include="Ketchup\BBox.cpp" />
+    <ClCompile Include="Ketchup\SpriteDisplay.cpp" />
+    <ClCompile Include="Ketchup\UIBase.cpp" />
+    <ClCompile Include="Ketchup\UICanvas.cpp" />
+    <ClCompile Include="Ketchup\CollisionTestTerrainCommand.cpp" />
+    <ClCompile Include="Ketchup\Line.cpp" />
+    <ClCompile Include="Ketchup\OBB.cpp" />
+    <ClCompile Include="Ketchup\BSphere.cpp" />
+    <ClCompile Include="Ketchup\Collidable.cpp" />
+    <ClCompile Include="Ketchup\CollidableGroup.cpp" />
+    <ClCompile Include="Ketchup\CollisionDeregistrationCommand.cpp" />
+    <ClCompile Include="Ketchup\CollisionManager.cpp" />
+    <ClCompile Include="Ketchup\CollisionRegistrationCommand.cpp" />
+    <ClCompile Include="Ketchup\CollisionTestPairCommand.cpp" />
+    <ClCompile Include="Ketchup\CollisionTestSelfCommand.cpp" />
+    <ClCompile Include="Ketchup\DefaultSceneUpdate.cpp" />
+    <ClCompile Include="Ketchup\CameraManager.cpp" />
+    <ClCompile Include="Ketchup\Drawable.cpp" />
+    <ClCompile Include="Ketchup\DrawableManager.cpp" />
+    <ClCompile Include="Ketchup\DrawDeregistrationCommand.cpp" />
+    <ClCompile Include="Ketchup\DrawRegistrationCommand.cpp" />
+    <ClCompile Include="Ketchup\EngineSettings.cpp" />
+    <ClCompile Include="Ketchup\FontManager.cpp" />
+    <ClCompile Include="Ketchup\FreezeTime.cpp" />
+    <ClCompile Include="Ketchup\GameObject.cpp" />
+    <ClCompile Include="Ketchup\GameObjectDeregistrationCommand.cpp" />
+    <ClCompile Include="Ketchup\GameObjectRegistrationCommand.cpp" />
+    <ClCompile Include="Ketchup\ImageManager.cpp" />
+    <ClCompile Include="Ketchup\Inputable.cpp" />
+    <ClCompile Include="Ketchup\InputableManager.cpp" />
+    <ClCompile Include="Ketchup\InputDeregistrationCommand.cpp" />
+    <ClCompile Include="Ketchup\InputKey.cpp" />
+    <ClCompile Include="Ketchup\InputRegistrationCommand.cpp" />
+    <ClCompile Include="Ketchup\Ketchup.cpp" />
+    <ClCompile Include="Ketchup\KeyListener.cpp" />
+    <ClCompile Include="Ketchup\KMath.cpp" />
+    <ClCompile Include="Ketchup\KSprite.cpp" />
+    <ClCompile Include="Ketchup\ModelManager.cpp" />
+    <ClCompile Include="Ketchup\Plane.cpp" />
+    <ClCompile Include="Ketchup\SceneTerrainManager.cpp" />
+    <ClCompile Include="Ketchup\ShowAABBCommand.cpp" />
+    <ClCompile Include="Ketchup\ShowOBBCommand.cpp" />
+    <ClCompile Include="Ketchup\ShowPipeCommand.cpp" />
+    <ClCompile Include="Ketchup\SoundManager.cpp" />
+    <ClCompile Include="Ketchup\Terrain.cpp" />
+    <ClCompile Include="Ketchup\TerrainIterator.cpp" />
+    <ClCompile Include="Ketchup\TerrainManager.cpp" />
+    <ClCompile Include="Ketchup\TerrainRect.cpp" />
+    <ClCompile Include="Ketchup\Track.cpp" />
+    <ClCompile Include="Ketchup\RegistrationBroker.cpp" />
+    <ClCompile Include="Ketchup\Scene.cpp" />
+    <ClCompile Include="Ketchup\SceneManager.cpp" />
+    <ClCompile Include="Ketchup\ScreenLog.cpp" />
+    <ClCompile Include="Ketchup\ScreenScale.cpp" />
+    <ClCompile Include="Ketchup\ShaderManager.cpp" />
+    <ClCompile Include="Ketchup\ShowBSphereCommand.cpp" />
+    <ClCompile Include="Ketchup\HUD.cpp" />
+    <ClCompile Include="Ketchup\ShowPointCommand.cpp" />
+    <ClCompile Include="Ketchup\Skybox.cpp" />
+    <ClCompile Include="Ketchup\SpriteFont.cpp" />
+    <ClCompile Include="Ketchup\SpriteString.cpp" />
+    <ClCompile Include="Ketchup\SwapSceneUpdate.cpp" />
+    <ClCompile Include="Ketchup\TextureManager.cpp" />
+    <ClCompile Include="Ketchup\TimeManager.cpp" />
+    <ClCompile Include="Ketchup\UIWidget.cpp" />
+    <ClCompile Include="Ketchup\Unpaused.cpp" />
+    <ClCompile Include="Ketchup\Updatable.cpp" />
+    <ClCompile Include="Ketchup\UpdatableManager.cpp" />
+    <ClCompile Include="Ketchup\UpdateDeregistrationCommand.cpp" />
+    <ClCompile Include="Ketchup\UpdateRegistrationCommand.cpp" />
+    <ClCompile Include="Ketchup\Visualizer.cpp" />
+    <ClCompile Include="Ketchup\VisualizerCommand.cpp" />
+    <ClCompile Include="Ketchup\VisualizerCommandFactory.cpp" />
+    <ClCompile Include="Ketchup\Wall.cpp" />
+    <ClCompile Include="BattleScene.cpp" />
+    <ClCompile Include="User\AimReticle.cpp" />
+    <ClCompile Include="User\AimRocketBehavior.cpp" />
+    <ClCompile Include="User\BeatCameraBehavior.cpp" />
+    <ClCompile Include="User\BotFlock.cpp" />
+    <ClCompile Include="User\BotTankControllerBase.cpp" />
+    <ClCompile Include="User\ClimbRocketBehavior.cpp" />
+    <ClCompile Include="User\ControlsScene.cpp" />
+    <ClCompile Include="User\GameSettings.cpp" />
+    <ClCompile Include="User\GoToControls.cpp" />
+    <ClCompile Include="User\GoToSongSelect.cpp" />
+    <ClCompile Include="User\GoToTankGame.cpp" />
+    <ClCompile Include="User\InputDelayAlarm.cpp" />
+    <ClCompile Include="User\main.cpp" />
+    <ClCompile Include="User\MusicScene.cpp" />
+    <ClCompile Include="User\Obstacle.cpp" />
+    <ClCompile Include="User\PostObstacle.cpp" />
+    <ClCompile Include="User\SongSelectScene.cpp" />
+    <ClCompile Include="User\StageScene.cpp" />
+    <ClCompile Include="User\SceneChangeTrigger.cpp" />
+    <ClCompile Include="User\DamageIndicator.cpp" />
+    <ClCompile Include="User\DefaultBotTankController.cpp" />
+    <ClCompile Include="User\BasicBullet.cpp" />
+    <ClCompile Include="User\BasicBulletFactory.cpp" />
+    <ClCompile Include="User\BasicGun.cpp" />
+    <ClCompile Include="User\BotUpdateTick.cpp" />
+    <ClCompile Include="User\BulletExpireAlarm.cpp" />
+    <ClCompile Include="User\DemoScene.cpp" />
+    <ClCompile Include="User\CustomizeTankScene.cpp" />
+    <ClCompile Include="User\Entity.cpp" />
+    <ClCompile Include="User\FireGunCooldown.cpp" />
+    <ClCompile Include="User\FireRocketBehavior.cpp" />
+    <ClCompile Include="User\FlockerBotTankController.cpp" />
+    <ClCompile Include="User\CameraController.cpp" />
+    <ClCompile Include="User\FollowCameraBehavior.cpp" />
+    <ClCompile Include="User\Gauge.cpp" />
+    <ClCompile Include="User\GodCameraBehavior.cpp" />
+    <ClCompile Include="User\Gun.cpp" />
+    <ClCompile Include="User\TitleMenu.cpp" />
+    <ClCompile Include="User\TitleScene.cpp" />
+    <ClCompile Include="User\TrackBuilder.cpp" />
+    <ClCompile Include="User\TankCustomizer.cpp" />
+    <ClCompile Include="User\TankSpec.cpp" />
+    <ClCompile Include="User\TrackDefiner.cpp" />
+    <ClCompile Include="User\TrackPointAlarm.cpp" />
+    <ClCompile Include="User\TutorialGameSettings.cpp" />
+    <ClCompile Include="User\UIElement.cpp" />
+    <ClCompile Include="User\LookAtCameraBehavior.cpp" />
+    <ClCompile Include="User\PlayerTankController.cpp" />
+    <ClCompile Include="User\Rocket.cpp" />
+    <ClCompile Include="User\RocketFactory.cpp" />
+    <ClCompile Include="User\RocketGun.cpp" />
+    <ClCompile Include="User\RotateTankController.cpp" />
+    <ClCompile Include="User\ScreenShaker.cpp" />
+    <ClCompile Include="User\Tank.cpp" />
+    <ClCompile Include="User\TankController.cpp" />
+    <ClCompile Include="User\DemoAlarm.cpp" />
+    <ClCompile Include="User\Transform.cpp" />
+    <ClCompile Include="User\WorldPlane.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\dist\irrKlang\dll\ikpFlac.dll" />
+    <None Include="..\dist\irrKlang\dll\ikpMP3.dll" />
+    <CopyFileToFolders Include="..\dist\irrKlang\dll\irrKlang.dll">
+      <FileType>Document</FileType>
+    </CopyFileToFolders>
+    <None Include="..\dist\irrKlang\lib\irrKlang.exp" />
+    <None Include="..\Doc\Alarms.cd" />
+    <None Include="..\Doc\GameObjects.cd" />
+    <None Include="..\Doc\Input.cd" />
+    <None Include="..\Doc\Ketchup.cd" />
+    <None Include="..\Doc\SceneManager.cd" />
+    <None Include="Gameplay.cd" />
+    <None Include="Ketchup\Collision.cd" />
+    <None Include="Ketchup\SelectorList.cd" />
+    <None Include="Ketchup\UI.cd" />
+    <None Include="Ketchup\tut_main.h" />
+    <None Include="User\MapLoading.cd" />
+    <None Include="User\Timing.cd" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

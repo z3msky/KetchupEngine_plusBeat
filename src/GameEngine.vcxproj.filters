@@ -1,0 +1,1920 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="_Libs">
+      <UniqueIdentifier>{1392bc0c-ded2-42a7-9ec1-333be4dadedd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application">
+      <UniqueIdentifier>{aef3393e-06a5-4f08-bf4a-3b6be12d1e04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\GLFW">
+      <UniqueIdentifier>{d22a518f-dd11-48ea-8247-bd82c5928233}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\GLFW\include">
+      <UniqueIdentifier>{f1613e77-99f1-482b-bccf-12b6784f3aa0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\GLFW\lib">
+      <UniqueIdentifier>{c350b52d-8efa-4eca-a258-d57d45c43245}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\SB6">
+      <UniqueIdentifier>{189a2178-2765-49df-b052-8eca24a60d61}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\SB6\lib">
+      <UniqueIdentifier>{841af908-0674-4949-8aa0-292e3e84a88b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\SB6\include">
+      <UniqueIdentifier>{d2f5d78b-d9cf-4bd9-bd4e-df7522de593c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\File">
+      <UniqueIdentifier>{fb44cdb2-f236-4b3b-833e-e9e2c3af59cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\File\lib">
+      <UniqueIdentifier>{23abe339-ce80-4523-b0f0-23747e3f512f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\File\include">
+      <UniqueIdentifier>{323b20aa-e08c-4260-84b1-1e85121a9e17}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\Math">
+      <UniqueIdentifier>{9fcc2c9b-3e4f-4ab2-a0c5-3099cdf90300}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\Math\lib">
+      <UniqueIdentifier>{ea7cbe8f-1aeb-4ad2-bd4e-fa300408bd5f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\Math\include">
+      <UniqueIdentifier>{5d126765-1977-4213-89fb-e004f6468da5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\AzulCore">
+      <UniqueIdentifier>{d3f91089-c7e6-474d-8376-afd372d35a8c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\AzulCore\lib">
+      <UniqueIdentifier>{8a854cfc-9294-4797-b476-0b2feacdd62f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\AzulCore\include">
+      <UniqueIdentifier>{60eabb98-a714-4df4-8fa1-3fb92ea55bd6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\MemTracker">
+      <UniqueIdentifier>{46b5b9d2-00c5-4f51-90d7-ee4b81cf7f37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup">
+      <UniqueIdentifier>{6f1f33a7-cee4-4caf-af4f-ccef393e83fe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User">
+      <UniqueIdentifier>{2c2ff355-774c-422f-9626-d25c8ed31638}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Asset Managers">
+      <UniqueIdentifier>{8ede45cd-1b4f-483d-83e6-e38d690310e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Camera">
+      <UniqueIdentifier>{918dd775-6c2b-4485-9fc6-4d85d92121d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\GameObject">
+      <UniqueIdentifier>{f0bec792-ede4-4519-aaa3-e6f4aae40ad4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Scene">
+      <UniqueIdentifier>{089e2b3d-8017-44e3-ab42-f8166537871d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Doc">
+      <UniqueIdentifier>{39659a6a-c6ad-4fb9-8f67-7f4dc329ad5a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Time">
+      <UniqueIdentifier>{9030a351-4b5c-4c81-b5e6-4cfdc6fe3a9b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Scene\RegistrationBroker">
+      <UniqueIdentifier>{d77375f8-5b05-467c-a101-ac49752dd32f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands">
+      <UniqueIdentifier>{35fded5a-6ff8-424d-9499-1b84d4185424}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Alarm">
+      <UniqueIdentifier>{291937ca-c029-4e42-a694-f0614604d829}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Draw">
+      <UniqueIdentifier>{88dad8f5-d1a2-4c51-9e10-9d99bf812d86}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Update">
+      <UniqueIdentifier>{4c6a2426-170a-4126-a7c1-51fc8cfb1731}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Input">
+      <UniqueIdentifier>{e96d5955-caed-4a24-8f06-3c7f80cef798}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\GameObject">
+      <UniqueIdentifier>{a5da9da1-5a44-4186-80e7-a008e6381e06}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Tools">
+      <UniqueIdentifier>{60ec46f8-2e81-4af8-ac05-4e1f2d1ca79a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Entity">
+      <UniqueIdentifier>{f912affb-cd78-4c29-b58e-bea2cf68eb2d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Entity\Transform">
+      <UniqueIdentifier>{5bc0d509-8512-4e91-9267-2d463f637b72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Scene\SceneManager">
+      <UniqueIdentifier>{568eb724-ff72-4b84-a446-7e1e645fba05}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Scene\SceneManager\SceneUpdateStrategy">
+      <UniqueIdentifier>{1ca24d3b-816d-406a-878e-5a2bde01ba85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Alarms">
+      <UniqueIdentifier>{373f4366-dafd-46b8-9e6f-199bbf16512b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Input">
+      <UniqueIdentifier>{a9a5fa8e-8767-4e00-9b3c-8fbb4e5ce97f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Updatable">
+      <UniqueIdentifier>{25659042-c19d-4d13-823d-96927020d799}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Drawable">
+      <UniqueIdentifier>{8c5136f2-1280-46e5-8664-0d7f5c52c0bc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Collision">
+      <UniqueIdentifier>{c1a934c8-aa21-4fed-bb73-30f5c6b4c714}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Collision">
+      <UniqueIdentifier>{4f4e24a3-c3b5-47e0-97ff-353e72f890e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Collision\CollisionTestCommand">
+      <UniqueIdentifier>{5d4b7acb-1b76-4e89-92c0-1155532e1194}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Collision\CollisionTestCommand\Dispatchers">
+      <UniqueIdentifier>{83cc28be-00a5-4f63-8f06-ab2d69d07974}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Collision\CollisionVolume">
+      <UniqueIdentifier>{68d150bc-348e-477e-83d3-b2999c41bebe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Collision\CollisionVolume\BSphere">
+      <UniqueIdentifier>{56dc4c18-93ff-48b5-8e83-a713b3f06ee7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Asset Managers\Shader">
+      <UniqueIdentifier>{1ca91efa-7d67-4080-8402-1a16f5a8e48f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Asset Managers\Image">
+      <UniqueIdentifier>{0d04a57a-6664-4cb5-a528-a88cd44f344d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Asset Managers\Model">
+      <UniqueIdentifier>{8a76b111-9813-4c3f-9505-d5673fcd6f13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Asset Managers\Texture">
+      <UniqueIdentifier>{9265ecb0-7840-4acd-962a-1fe863c849ff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Tools\Visualizer">
+      <UniqueIdentifier>{8027dbb7-f266-4c2d-ab85-86b536ad668e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Tools\Visualizer\VisualizerCommands">
+      <UniqueIdentifier>{c2d36e57-0536-4b37-aee1-373fba212e4d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Asset Managers\Font">
+      <UniqueIdentifier>{311e99ee-60ab-463a-9e74-72ec7da09c11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Tools\ScreenScale">
+      <UniqueIdentifier>{e96c450a-dafa-47ff-90aa-dfd4bf36e712}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Tools\ScreenLog">
+      <UniqueIdentifier>{ce1c4bef-7787-4fdc-88f2-5737613db65d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\2D">
+      <UniqueIdentifier>{3e48a323-650c-4fe8-93d5-68d3818292ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\2D\KSprite">
+      <UniqueIdentifier>{456b793e-ec20-4445-9128-6bb588051434}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\2D\Text">
+      <UniqueIdentifier>{6a4dc8a0-ed31-4bd9-bc19-001636f29b77}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Doc\Doxygen">
+      <UniqueIdentifier>{0e3cf52b-f4c1-4fae-a377-53ff1d4f6f0e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\EngineSettings">
+      <UniqueIdentifier>{b66fd0ce-0c5b-4e33-8b26-8d6869e06085}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\DemoGame">
+      <UniqueIdentifier>{bc70b3e1-d900-4a18-9b95-925b56580fbd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\DemoGame\GameSettings">
+      <UniqueIdentifier>{462edf79-1895-4863-b153-7f6c3e51ae4b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\DemoGame\DemoScene">
+      <UniqueIdentifier>{59f12c7a-1fc3-4770-8f8c-48b25356dd5c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\DemoGame\WorldPlane">
+      <UniqueIdentifier>{7b965954-477b-4591-b0dc-66b5f9874645}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Sound">
+      <UniqueIdentifier>{99650813-3b79-46da-af4c-03ea2865fa60}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\irrKlang">
+      <UniqueIdentifier>{4ce5d78f-a370-4286-940d-d5ea6bee90ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\irrKlang\include">
+      <UniqueIdentifier>{37c51997-f654-4bbb-bf51-47a3072cb46a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\irrKlang\dll">
+      <UniqueIdentifier>{256f37c5-df3b-4229-be69-7b2c2580caa1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\irrKlang\lib">
+      <UniqueIdentifier>{7ed2b90f-7ff5-407a-9643-54febf9b9f07}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Sound\SoundManager">
+      <UniqueIdentifier>{b2af7e77-9538-401d-bb85-3e404581f67c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\CameraControl">
+      <UniqueIdentifier>{6f953b8b-aefa-46f3-8e41-7e493c9e89ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\CameraControl\CameraBehavior">
+      <UniqueIdentifier>{573e6778-fd46-4603-98c9-71a9e54bcfb3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\CameraControl\ScreenShaker">
+      <UniqueIdentifier>{6e5cf9f0-b364-40aa-b78c-c34cc805300a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\midifile">
+      <UniqueIdentifier>{6fd617ab-083a-4ba5-8ff9-2d2918d20638}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\midifile\include">
+      <UniqueIdentifier>{473f3a60-6019-40d0-bfa5-a7ecc8bb0ccd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\midifile\lib">
+      <UniqueIdentifier>{c75744c3-df78-4296-a87d-a00f442579c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Collision\CollisionVolume\BBox">
+      <UniqueIdentifier>{cfdc520f-417e-46dc-b802-4231062f7be7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup Beat!">
+      <UniqueIdentifier>{51dce8ad-892b-483a-a9b8-c07e9686a3a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Doc\Ketchup Beat!">
+      <UniqueIdentifier>{d76b32ac-ebb1-45ea-a886-fc92bd423762}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Terrain">
+      <UniqueIdentifier>{8400b414-dba1-4131-aea3-72d0756906e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Tools\Math">
+      <UniqueIdentifier>{d1387846-f69a-41cf-b431-ee5fd167258c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Tools\Math\Line">
+      <UniqueIdentifier>{c20f317f-a536-41c5-81b9-ea1fadbe9a18}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Tools\Math\Plane">
+      <UniqueIdentifier>{5c691b55-03d3-4ea5-8196-782e8b230bb7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\2D\UI">
+      <UniqueIdentifier>{f29fd97c-423b-4317-b8e3-50709d7624a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup Beat!\Report">
+      <UniqueIdentifier>{77edbeaa-8459-43c2-885f-93daf36ee9d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup Beat!\Gameplay">
+      <UniqueIdentifier>{8cc215d6-bbf5-4fad-9af9-a49b199ce868}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup Beat!\Gameplay\Song Loading">
+      <UniqueIdentifier>{b0bebafa-d89d-4805-8520-d4f37c3c4eff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup Beat!\Gameplay\Gameplay Objects">
+      <UniqueIdentifier>{1b228447-98c5-42fd-9447-299335ab9007}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup Beat!\Gameplay\Gameplay Objects\Notes">
+      <UniqueIdentifier>{27cabbc7-dfff-4ad9-ad8c-148a16bd16ec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup Beat!\Song">
+      <UniqueIdentifier>{224e66e9-3b34-490f-bcaa-1bb6f9066176}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup Beat!\Menus">
+      <UniqueIdentifier>{517aa5a5-306d-4811-af04-3b0c5b02ba2d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup Beat!\Settings">
+      <UniqueIdentifier>{695e49cf-5f2b-4859-b78f-e84986354d18}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup Beat!\Data">
+      <UniqueIdentifier>{e8800da6-2466-465c-b7c1-1169e6bba585}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup Beat!\ScoreManager">
+      <UniqueIdentifier>{c9d82217-39ba-4fba-ae2a-ef3c48f751a0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup Beat!\Menus\SongSelect">
+      <UniqueIdentifier>{26f69ba9-639b-445a-a922-2add1e0df42d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup Beat!\Menus\Displays">
+      <UniqueIdentifier>{4b36c5a9-59e2-4c73-8b4e-d0be6316d213}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\2D\UI\Built in Widgets">
+      <UniqueIdentifier>{bc1241cd-6564-4f97-8a2d-5970888d4088}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\2D\UI\Built in Widgets\SelectorList">
+      <UniqueIdentifier>{c4aa402e-141f-40f7-b604-bcb37af7cb95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\2D\UI\Built in Widgets\SelectorList\SceneSelectorItem">
+      <UniqueIdentifier>{f1768284-4992-4799-80ca-9bd78974767c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\2D\UI\Built in Widgets\SpriteDisplay">
+      <UniqueIdentifier>{0ddb88db-297a-45ef-9f78-a7c14768f2bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Built-In Entities">
+      <UniqueIdentifier>{e6c923e4-dd28-448e-b6ce-60e0114bf672}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Built-In Entities\Skybox">
+      <UniqueIdentifier>{49b86a28-6600-4059-9093-5f375863a890}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Built-In Entities\Wall">
+      <UniqueIdentifier>{c47d7007-7a5d-404b-b52f-c109bbf3d0ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Tools\Math\Math structs">
+      <UniqueIdentifier>{f02b370a-a966-46a0-8378-06b5591a78f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\CameraControl\BeatCameraBehavior">
+      <UniqueIdentifier>{7e32c8d5-66cf-406d-b839-8814044e8d0b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Ketchup\Asset Managers\Terrain">
+      <UniqueIdentifier>{cded3a75-466e-43fd-8c78-3ac1ff020036}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\fight-game">
+      <UniqueIdentifier>{719fdec8-a638-4e3f-b3b2-e47fe61e3472}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final">
+      <UniqueIdentifier>{d02d2233-cab6-4e0c-acbd-4e3d7b7dbd3c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\Scenes for Final">
+      <UniqueIdentifier>{d8ce1bc9-ed94-41b6-bf21-5be59d5c670f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\Scenes for Final\TitleScene">
+      <UniqueIdentifier>{21fa0172-76f7-4ab6-9d11-6beafe0d7555}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\Scenes for Final\TitleScene\TitleMenu">
+      <UniqueIdentifier>{21186b27-105b-417a-9417-a094d4ab653c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\Scenes for Final\SongScene">
+      <UniqueIdentifier>{c65904fd-365c-482f-bba4-737392d3505d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\Scenes for Final\SongSelectionScene">
+      <UniqueIdentifier>{87b29c3b-5989-4074-bc1a-707b4809c65c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\Scenes for Final\ControlsScene">
+      <UniqueIdentifier>{8a390c68-1bd5-4e64-8688-29cb006f562f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\Scenes for Final\StageScene">
+      <UniqueIdentifier>{13a986c0-74c1-4034-a3a2-debb6e847cd5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\Settings for Final">
+      <UniqueIdentifier>{8516fa6e-34a8-4685-a6de-d24d162fb216}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame">
+      <UniqueIdentifier>{3d7b254e-2fd0-40dd-96b3-80b3c11c0e44}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\HUD">
+      <UniqueIdentifier>{7ae9b2fc-b9be-496c-a1a5-937fcbced745}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\HUD\Gauge">
+      <UniqueIdentifier>{551bcdaf-ad9c-41f6-befc-318118c2b697}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Player">
+      <UniqueIdentifier>{dd843a2d-69bf-40ad-98d7-fe5e49d9a3ff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Player\AimReticle">
+      <UniqueIdentifier>{80879f41-0ee7-4b7d-9491-c0b4cc2b171b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Player\DamageIndicator">
+      <UniqueIdentifier>{97d72752-5b32-4383-9dff-0cfd2227422c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\SceneChangeTrigger">
+      <UniqueIdentifier>{76ce4ef2-d2dd-4efe-a7a0-069212614c65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Scenes">
+      <UniqueIdentifier>{b6f76d5b-1b1a-4432-9e3c-7f27afd75c51}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Scenes\Customize">
+      <UniqueIdentifier>{eb343d45-281c-4e34-b151-5208296da891}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Scenes\Customize\TankControllers">
+      <UniqueIdentifier>{d08491f7-c1fe-4772-8445-1bfc9d028cc0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Scenes\Customize\TankCustomizer">
+      <UniqueIdentifier>{fee8c84c-9c1a-420e-acfc-ab42eb365d9d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Specs">
+      <UniqueIdentifier>{5b955e0e-03c2-4fbf-924d-ed18c3b2c32c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Tank">
+      <UniqueIdentifier>{b8cd8cc9-7c77-4a21-8426-91ba3a032402}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Tank\TankController">
+      <UniqueIdentifier>{0bb5be74-0e6f-4610-9ead-c42ba6f4e398}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Team">
+      <UniqueIdentifier>{c7ea45d5-741d-4613-803a-92dbbd575ae8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Track">
+      <UniqueIdentifier>{0de6c39b-ab96-49f7-8d79-faf37dce465c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Track\Definer">
+      <UniqueIdentifier>{24a8d151-879d-43ae-84f0-b164c9c0b949}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Track\Builder">
+      <UniqueIdentifier>{99880cd9-755e-40aa-9b50-74fb6c2a0443}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\UIElement">
+      <UniqueIdentifier>{765f219e-d15d-4904-bbd5-6a716cf3677b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Bots">
+      <UniqueIdentifier>{f3ab9fff-2664-43bd-9b82-2dc7c2665348}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Bots\BotFlock">
+      <UniqueIdentifier>{6150a4d1-5def-4403-95d8-7f3f798de9ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Bots\DefaultBot">
+      <UniqueIdentifier>{3140e60b-eb24-4ef7-b6e5-4a00a7af9249}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Guns">
+      <UniqueIdentifier>{52054e76-c0d5-4163-b61a-20e22181d5a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Guns\Gun Base">
+      <UniqueIdentifier>{6470f684-51e1-451d-8187-4d59b42d8bff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Guns\BasicGun">
+      <UniqueIdentifier>{ca317d17-4848-48b7-920c-7fcb5b4078b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Guns\Rocket">
+      <UniqueIdentifier>{a0b2324e-513f-4f40-8b70-73e889d3fe96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Guns\Rocket\RocketBehaviors">
+      <UniqueIdentifier>{81320884-6bdd-4c4c-80c5-d4d130165de9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\TankGame\Obstacle">
+      <UniqueIdentifier>{d5103dd8-b911-45ca-b57b-79cfbe0e4d3e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\UI for Final">
+      <UniqueIdentifier>{162ad762-0b4f-4bef-a78d-042bb38b7e7c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\UI for Final\PauseMenu">
+      <UniqueIdentifier>{d3b887ec-fb3f-4a7e-b56d-113be7a2aad2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\UI for Final\PauseMenu\PauseMode">
+      <UniqueIdentifier>{0ca51002-6b7e-4880-b568-f71ff5a36f34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\UI for Final\GoBack">
+      <UniqueIdentifier>{91b15633-d67b-4777-a6ff-4e1a05c4794f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\UI for Final\Title">
+      <UniqueIdentifier>{1c1f4212-5a20-4fa1-befd-5018c71ba137}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User\Final\UI for Final\MenuItems">
+      <UniqueIdentifier>{65d46c2a-4b96-4955-890e-a49e153e3467}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\dist\GLFW\include\GL\glfw.h">
+      <Filter>_Libs\GLFW\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\arcball.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\object.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\sb6.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\sb6ext.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\sb6ktx.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\sb6mfile.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\shader.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\vmath.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\GL\gl3w.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\GL\glcorearb.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\GL\glext.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\GL\glxext.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\GL\wglext.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\File\include\File.h">
+      <Filter>_Libs\File\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\Align16.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\Constants.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\Enum.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\MathEngine.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\Matrix.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\Util.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\Vect.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\AzulCore.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\AzulFileHdr.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\AzulHelper.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Camera.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\DebugOut.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Engine.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GpuVertTypes.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_ColorByPosition.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_ColorNoTexture.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_ColorNoTextureLight.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_Sprite.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_SpriteBox.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_TextureFlat.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_TextureLight.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_WireframeAutoColor.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_WireframeConstantColor.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Image.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Keyboard.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\LibrarySetup.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Model.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Mouse.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Rect.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\ShaderObject.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Texture.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\TextureTGA.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\MathApp.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\Quat.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\QuatApp.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\VectApp.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\ModelTools.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\MemTracker\Framework.h">
+      <Filter>_Libs\MemTracker</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\MemTracker\ProjectSettings.h">
+      <Filter>_Libs\MemTracker</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Ketchup.h">
+      <Filter>Application\Ketchup</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CameraManager.h">
+      <Filter>Application\Ketchup\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\GameObject.h">
+      <Filter>Application\Ketchup\GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Scene.h">
+      <Filter>Application\Ketchup\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="User\DemoScene.h">
+      <Filter>Application\User\DemoGame\DemoScene</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Updatable.h">
+      <Filter>Application\Ketchup\Updatable</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Drawable.h">
+      <Filter>Application\Ketchup\Drawable</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\RegistrationBroker.h">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SceneRegistrationCommand.h">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\TimeManager.h">
+      <Filter>Application\Ketchup\Time</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\KetchupAttorney.h">
+      <Filter>Application\Ketchup</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\TimeManagerAttorney.h">
+      <Filter>Application\Ketchup\Time</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\AlarmAttorney.h">
+      <Filter>Application\Ketchup\Alarms</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\DrawableAttorney.h">
+      <Filter>Application\Ketchup\Drawable</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SceneAttorney.h">
+      <Filter>Application\Ketchup\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\UpdatableAttorney.h">
+      <Filter>Application\Ketchup\Updatable</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Inputable.h">
+      <Filter>Application\Ketchup\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\KeyEvent.h">
+      <Filter>Application\Ketchup\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\InputableAttorney.h">
+      <Filter>Application\Ketchup\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\AlarmManager.h">
+      <Filter>Application\Ketchup\Alarms</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\InputableManager.h">
+      <Filter>Application\Ketchup\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\DrawableManager.h">
+      <Filter>Application\Ketchup\Drawable</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\UpdatableManager.h">
+      <Filter>Application\Ketchup\Updatable</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\RegistrationState.h">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Command.h">
+      <Filter>Application\Ketchup\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\AlarmDeregistrationCommand.h">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Alarm</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\AlarmRegistrationCommand.h">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Alarm</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\DrawDeregistrationCommand.h">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\DrawRegistrationCommand.h">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\UpdateDeregistrationCommand.h">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Update</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\UpdateRegistrationCommand.h">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Update</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\InputDeregistrationCommand.h">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\InputRegistrationCommand.h">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\GameObjectDeregistrationCommand.h">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\GameObjectRegistrationCommand.h">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="User\Transform.h">
+      <Filter>Application\Ketchup\Entity\Transform</Filter>
+    </ClInclude>
+    <ClInclude Include="User\Entity.h">
+      <Filter>Application\Ketchup\Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="User\BasicBullet.h">
+      <Filter>Application\User\Final\TankGame\Guns\BasicGun</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Alarm.h">
+      <Filter>Application\Ketchup\Alarms</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\FreezeTime.h">
+      <Filter>Application\Ketchup\Time</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\DefaultSceneUpdate.h">
+      <Filter>Application\Ketchup\Scene\SceneManager\SceneUpdateStrategy</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SceneUpdateStrategy.h">
+      <Filter>Application\Ketchup\Scene\SceneManager\SceneUpdateStrategy</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SwapSceneUpdate.h">
+      <Filter>Application\Ketchup\Scene\SceneManager\SceneUpdateStrategy</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SceneManager.h">
+      <Filter>Application\Ketchup\Scene\SceneManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SceneManagerAttorney.h">
+      <Filter>Application\Ketchup\Scene\SceneManager</Filter>
+    </ClInclude>
+    <ClInclude Include="User\CustomizeTankScene.h">
+      <Filter>Application\User\Final\TankGame\Scenes\Customize</Filter>
+    </ClInclude>
+    <ClInclude Include="User\CameraController.h">
+      <Filter>Application\User\CameraControl</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\NullScene.h">
+      <Filter>Application\Ketchup\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="User\BulletExpireAlarm.h">
+      <Filter>Application\User\Final\TankGame\Guns\BasicGun</Filter>
+    </ClInclude>
+    <ClInclude Include="User\WorldPlane.h">
+      <Filter>Application\User\DemoGame\WorldPlane</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\GameObjectAttorney.h">
+      <Filter>Application\Ketchup\GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="User\Tank.h">
+      <Filter>Application\User\Final\TankGame\Tank</Filter>
+    </ClInclude>
+    <ClInclude Include="User\TankController.h">
+      <Filter>Application\User\Final\TankGame\Tank\TankController</Filter>
+    </ClInclude>
+    <ClInclude Include="User\TankMovementInput.h">
+      <Filter>Application\User\Final\TankGame\Tank</Filter>
+    </ClInclude>
+    <ClInclude Include="User\DemoAlarm.h">
+      <Filter>Application\User\DemoGame\DemoScene</Filter>
+    </ClInclude>
+    <ClInclude Include="User\BasicBulletFactory.h">
+      <Filter>Application\User\Final\TankGame\Guns\BasicGun</Filter>
+    </ClInclude>
+    <ClInclude Include="User\Gun.h">
+      <Filter>Application\User\Final\TankGame\Guns\Gun Base</Filter>
+    </ClInclude>
+    <ClInclude Include="User\FireGunCooldown.h">
+      <Filter>Application\User\Final\TankGame\Guns\Gun Base</Filter>
+    </ClInclude>
+    <ClInclude Include="User\BasicGun.h">
+      <Filter>Application\User\Final\TankGame\Guns\BasicGun</Filter>
+    </ClInclude>
+    <ClInclude Include="User\AimReticle.h">
+      <Filter>Application\User\Final\TankGame\Player\AimReticle</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CollisionManager.h">
+      <Filter>Application\Ketchup\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CollidableGroup.h">
+      <Filter>Application\Ketchup\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Collidable.h">
+      <Filter>Application\Ketchup\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CollisionDeregistrationCommand.h">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CollisionRegistrationCommand.h">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CollidableAttorney.h">
+      <Filter>Application\Ketchup\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CollisionTestCommand.h">
+      <Filter>Application\Ketchup\Collision\CollisionTestCommand</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CollisionTestPairCommand.h">
+      <Filter>Application\Ketchup\Collision\CollisionTestCommand</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CollisionTestSelfCommand.h">
+      <Filter>Application\Ketchup\Collision\CollisionTestCommand</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CollisionDispatcherBase.h">
+      <Filter>Application\Ketchup\Collision\CollisionTestCommand\Dispatchers</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CollisionDispatcher.h">
+      <Filter>Application\Ketchup\Collision\CollisionTestCommand\Dispatchers</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CollidableGroupAttorney.h">
+      <Filter>Application\Ketchup\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\InputKey.h">
+      <Filter>Application\Ketchup\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\KeyListener.h">
+      <Filter>Application\Ketchup\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="User\PlayerTankController.h">
+      <Filter>Application\User\Final\TankGame\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="User\BotUpdateTick.h">
+      <Filter>Application\User\Final\TankGame\Bots</Filter>
+    </ClInclude>
+    <ClInclude Include="User\BotFlock.h">
+      <Filter>Application\User\Final\TankGame\Bots\BotFlock</Filter>
+    </ClInclude>
+    <ClInclude Include="User\FlockerBotTankController.h">
+      <Filter>Application\User\Final\TankGame\Bots\BotFlock</Filter>
+    </ClInclude>
+    <ClInclude Include="User\DefaultBotTankController.h">
+      <Filter>Application\User\Final\TankGame\Bots\DefaultBot</Filter>
+    </ClInclude>
+    <ClInclude Include="User\BotTankControllerBase.h">
+      <Filter>Application\User\Final\TankGame\Bots</Filter>
+    </ClInclude>
+    <ClInclude Include="User\Rocket.h">
+      <Filter>Application\User\Final\TankGame\Guns\Rocket</Filter>
+    </ClInclude>
+    <ClInclude Include="User\RocketFactory.h">
+      <Filter>Application\User\Final\TankGame\Guns\Rocket</Filter>
+    </ClInclude>
+    <ClInclude Include="User\RocketGun.h">
+      <Filter>Application\User\Final\TankGame\Guns\Rocket</Filter>
+    </ClInclude>
+    <ClInclude Include="User\ClimbRocketBehavior.h">
+      <Filter>Application\User\Final\TankGame\Guns\Rocket\RocketBehaviors</Filter>
+    </ClInclude>
+    <ClInclude Include="User\RocketBehavior.h">
+      <Filter>Application\User\Final\TankGame\Guns\Rocket\RocketBehaviors</Filter>
+    </ClInclude>
+    <ClInclude Include="User\AimRocketBehavior.h">
+      <Filter>Application\User\Final\TankGame\Guns\Rocket\RocketBehaviors</Filter>
+    </ClInclude>
+    <ClInclude Include="User\FireRocketBehavior.h">
+      <Filter>Application\User\Final\TankGame\Guns\Rocket\RocketBehaviors</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\BSphere.h">
+      <Filter>Application\Ketchup\Collision\CollisionVolume\BSphere</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CollisionVolume.h">
+      <Filter>Application\Ketchup\Collision\CollisionVolume</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Colors.h">
+      <Filter>Application\Ketchup\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="User\CameraBehavior.h">
+      <Filter>Application\User\CameraControl\CameraBehavior</Filter>
+    </ClInclude>
+    <ClInclude Include="User\FollowCameraBehavior.h">
+      <Filter>Application\User\CameraControl\CameraBehavior</Filter>
+    </ClInclude>
+    <ClInclude Include="User\GodCameraBehavior.h">
+      <Filter>Application\User\CameraControl\CameraBehavior</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Visualizer.h">
+      <Filter>Application\Ketchup\Tools\Visualizer</Filter>
+    </ClInclude>
+    <ClInclude Include="User\Team.h">
+      <Filter>Application\User\Final\TankGame\Team</Filter>
+    </ClInclude>
+    <ClInclude Include="User\ScreenShaker.h">
+      <Filter>Application\User\CameraControl\ScreenShaker</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\VisualizerCommand.h">
+      <Filter>Application\Ketchup\Tools\Visualizer\VisualizerCommands</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\VisualizerAttorney.h">
+      <Filter>Application\Ketchup\Tools\Visualizer</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\ShowBSphereCommand.h">
+      <Filter>Application\Ketchup\Tools\Visualizer\VisualizerCommands</Filter>
+    </ClInclude>
+    <ClInclude Include="User\DamageIndicator.h">
+      <Filter>Application\User\Final\TankGame\Player\DamageIndicator</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\KSprite.h">
+      <Filter>Application\Ketchup\2D\KSprite</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\HUD.h">
+      <Filter>Application\User\Final\TankGame\HUD</Filter>
+    </ClInclude>
+    <ClInclude Include="User\Gauge.h">
+      <Filter>Application\User\Final\TankGame\HUD\Gauge</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\ShaderManager.h">
+      <Filter>Application\Ketchup\Asset Managers\Shader</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\ImageManager.h">
+      <Filter>Application\Ketchup\Asset Managers\Image</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\ImageManagerAttorney.h">
+      <Filter>Application\Ketchup\Asset Managers\Image</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\ModelManager.h">
+      <Filter>Application\Ketchup\Asset Managers\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\TextureManager.h">
+      <Filter>Application\Ketchup\Asset Managers\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\ModelManagerAttorney.h">
+      <Filter>Application\Ketchup\Asset Managers\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\ShaderManagerAttorney.h">
+      <Filter>Application\Ketchup\Asset Managers\Shader</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\TextureManagerAttorney.h">
+      <Filter>Application\Ketchup\Asset Managers\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\VisualizerCommandFactory.h">
+      <Filter>Application\Ketchup\Tools\Visualizer\VisualizerCommands</Filter>
+    </ClInclude>
+    <ClInclude Include="User\UIElement.h">
+      <Filter>Application\User\Final\TankGame\UIElement</Filter>
+    </ClInclude>
+    <ClInclude Include="User\SceneChangeTrigger.h">
+      <Filter>Application\User\Final\TankGame\SceneChangeTrigger</Filter>
+    </ClInclude>
+    <ClInclude Include="User\RotateTankController.h">
+      <Filter>Application\User\Final\TankGame\Scenes\Customize\TankControllers</Filter>
+    </ClInclude>
+    <ClInclude Include="User\LookAtCameraBehavior.h">
+      <Filter>Application\User\CameraControl\CameraBehavior</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SpriteFont.h">
+      <Filter>Application\Ketchup\2D\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SpriteString.h">
+      <Filter>Application\Ketchup\2D\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\FontManager.h">
+      <Filter>Application\Ketchup\Asset Managers\Font</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\FontManagerAttorney.h">
+      <Filter>Application\Ketchup\Asset Managers\Font</Filter>
+    </ClInclude>
+    <ClInclude Include="User\TankCustomizer.h">
+      <Filter>Application\User\Final\TankGame\Scenes\Customize\TankCustomizer</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\ScreenLog.h">
+      <Filter>Application\Ketchup\Tools\ScreenLog</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\ScreenLogAttorney.h">
+      <Filter>Application\Ketchup\Tools\ScreenLog</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\ScreenScale.h">
+      <Filter>Application\Ketchup\Tools\ScreenScale</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\ScreenScaleAttorney.h">
+      <Filter>Application\Ketchup\Tools\ScreenScale</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Skybox.h">
+      <Filter>Application\Ketchup\Built-In Entities\Skybox</Filter>
+    </ClInclude>
+    <ClInclude Include="User\TankSpec.h">
+      <Filter>Application\User\Final\TankGame\Specs</Filter>
+    </ClInclude>
+    <ClInclude Include="User\StageScene.h">
+      <Filter>Application\User\Final\Scenes for Final\StageScene</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Track.h">
+      <Filter>Application\User\Final\TankGame\Track</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\ShowPointCommand.h">
+      <Filter>Application\Ketchup\Tools\Visualizer\VisualizerCommands</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Getting_Started.h">
+      <Filter>Application\Doc\Doxygen</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\tut_load.h">
+      <Filter>Application\Doc\Doxygen</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\tut_scene.h">
+      <Filter>Application\Doc\Doxygen</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\EngineSettings.h">
+      <Filter>Application\Ketchup\EngineSettings</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\EngineSettingsAttorney.h">
+      <Filter>Application\Ketchup\EngineSettings</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\tut_setting.h">
+      <Filter>Application\Doc\Doxygen</Filter>
+    </ClInclude>
+    <ClInclude Include="User\TutorialGameSettings.h">
+      <Filter>Application\User\DemoGame\GameSettings</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\tut_gobj.h">
+      <Filter>Application\Doc\Doxygen</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\tut_input.h">
+      <Filter>Application\Doc\Doxygen</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\tut_update.h">
+      <Filter>Application\Doc\Doxygen</Filter>
+    </ClInclude>
+    <ClInclude Include="User\TrackDefiner.h">
+      <Filter>Application\User\Final\TankGame\Track\Definer</Filter>
+    </ClInclude>
+    <ClInclude Include="User\TrackPointAlarm.h">
+      <Filter>Application\User\Final\TankGame\Track\Definer</Filter>
+    </ClInclude>
+    <ClInclude Include="User\TrackBuilder.h">
+      <Filter>Application\User\Final\TankGame\Track\Builder</Filter>
+    </ClInclude>
+    <ClInclude Include="User\GameSettings.h">
+      <Filter>Application\User\Final\Settings for Final</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_ESoundEngineOptions.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_ESoundOutputDrivers.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_EStreamModes.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_IAudioRecorder.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_IAudioStream.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_IAudioStreamLoader.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_IFileFactory.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_IFileReader.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_IRefCounted.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_irrKlangTypes.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_ISound.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_ISoundDeviceList.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_ISoundEffectControl.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_ISoundEngine.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_ISoundMixedOutputReceiver.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_ISoundSource.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_ISoundStopEventReceiver.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_IVirtualRefCounted.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_SAudioStreamFormat.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\ik_vec3d.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\irrKlang\include\irrKlang.h">
+      <Filter>_Libs\irrKlang\include</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SoundManagerAttorney.h">
+      <Filter>Application\Ketchup\Sound\SoundManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SoundManager.h">
+      <Filter>Application\Ketchup\Sound\SoundManager</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\midifile\include\Binasc.h">
+      <Filter>_Libs\midifile\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\midifile\include\MidiEvent.h">
+      <Filter>_Libs\midifile\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\midifile\include\MidiEventList.h">
+      <Filter>_Libs\midifile\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\midifile\include\MidiFile.h">
+      <Filter>_Libs\midifile\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\midifile\include\MidiMessage.h">
+      <Filter>_Libs\midifile\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\midifile\include\Options.h">
+      <Filter>_Libs\midifile\include</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\AABB.h">
+      <Filter>Application\Ketchup\Collision\CollisionVolume\BBox</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\ShowAABBCommand.h">
+      <Filter>Application\Ketchup\Tools\Visualizer\VisualizerCommands</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CollisionVolumeAttorney.h">
+      <Filter>Application\Ketchup\Collision\CollisionVolume</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\OBB.h">
+      <Filter>Application\Ketchup\Collision\CollisionVolume\BBox</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\ShowOBBCommand.h">
+      <Filter>Application\Ketchup\Tools\Visualizer\VisualizerCommands</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\ShowPipeCommand.h">
+      <Filter>Application\Ketchup\Tools\Visualizer\VisualizerCommands</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\TerrainManager.h">
+      <Filter>Application\Ketchup\Asset Managers\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\TerrainManagerAttorney.h">
+      <Filter>Application\Ketchup\Asset Managers\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Terrain.h">
+      <Filter>Application\Ketchup\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SceneTerrainManager.h">
+      <Filter>Application\Ketchup\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\NullTerrain.h">
+      <Filter>Application\Ketchup\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CollisionTestTerrainCommand.h">
+      <Filter>Application\Ketchup\Collision\CollisionTestCommand</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\CollisionDispatcherTerrain.h">
+      <Filter>Application\Ketchup\Collision\CollisionTestCommand\Dispatchers</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\TerrainRect.h">
+      <Filter>Application\Ketchup\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\TerrainIterator.h">
+      <Filter>Application\Ketchup\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\TerrainRectAttorney.h">
+      <Filter>Application\Ketchup\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\TerrainIteratorAttorney.h">
+      <Filter>Application\Ketchup\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\KMath.h">
+      <Filter>Application\Ketchup\Tools\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Line.h">
+      <Filter>Application\Ketchup\Tools\Math\Line</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Plane.h">
+      <Filter>Application\Ketchup\Tools\Math\Plane</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\UIWidget.h">
+      <Filter>Application\Ketchup\2D\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\UICanvas.h">
+      <Filter>Application\Ketchup\2D\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\UIBase.h">
+      <Filter>Application\Ketchup\2D\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SelectorList.h">
+      <Filter>Application\Ketchup\2D\UI\Built in Widgets\SelectorList</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SelectorListItem.h">
+      <Filter>Application\Ketchup\2D\UI\Built in Widgets\SelectorList</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SceneSelectorItem.h">
+      <Filter>Application\Ketchup\2D\UI\Built in Widgets\SelectorList\SceneSelectorItem</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SpriteDisplay.h">
+      <Filter>Application\Ketchup\2D\UI\Built in Widgets\SpriteDisplay</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\GameReportScene.h">
+      <Filter>Application\Ketchup Beat!\Report</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\MidiReader.h">
+      <Filter>Application\Ketchup Beat!\Gameplay\Song Loading</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\GameSongFinishedBehavior.h">
+      <Filter>Application\Ketchup Beat!\Song</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\MusicGameSettings.h">
+      <Filter>Application\Ketchup Beat!\Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\MusicConstant.h">
+      <Filter>Application\Ketchup Beat!\Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\MusicScoreManager.h">
+      <Filter>Application\Ketchup Beat!\ScoreManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\LaneAttorney.h">
+      <Filter>Application\Ketchup Beat!\Gameplay\Gameplay Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\Lane.h">
+      <Filter>Application\Ketchup Beat!\Gameplay\Gameplay Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\PressNote.h">
+      <Filter>Application\Ketchup Beat!\Gameplay\Gameplay Objects\Notes</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\Note.h">
+      <Filter>Application\Ketchup Beat!\Gameplay\Gameplay Objects\Notes</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\ReleaseNote.h">
+      <Filter>Application\Ketchup Beat!\Gameplay\Gameplay Objects\Notes</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\ReportScene.h">
+      <Filter>Application\Ketchup Beat!\Report</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\ScoreReport.h">
+      <Filter>Application\Ketchup Beat!\Report</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\SongPlayer.h">
+      <Filter>Application\Ketchup Beat!\Song</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\SongFinishedBehavior.h">
+      <Filter>Application\Ketchup Beat!\Song</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\PlaythroughData.h">
+      <Filter>Application\Ketchup Beat!\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\SongMetadata.h">
+      <Filter>Application\Ketchup Beat!\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\SongSelectorItem.h">
+      <Filter>Application\Ketchup Beat!\Menus\SongSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\SongLibrary.h">
+      <Filter>Application\Ketchup Beat!\Menus\SongSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="Beat\MetaDisplay.h">
+      <Filter>Application\Ketchup Beat!\Menus\Displays</Filter>
+    </ClInclude>
+    <ClInclude Include="User\InputDelayAlarm.h">
+      <Filter>Application\Ketchup Beat!\Menus\SongSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\RotatingSkybox.h">
+      <Filter>Application\Ketchup\Built-In Entities\Skybox</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Wall.h">
+      <Filter>Application\Ketchup\Built-In Entities\Wall</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\SATAxes.h">
+      <Filter>Application\Ketchup\Tools\Math\Math structs</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\BBox.h">
+      <Filter>Application\Ketchup\Collision\CollisionVolume\BBox</Filter>
+    </ClInclude>
+    <ClInclude Include="User\Obstacle.h">
+      <Filter>Application\User\Final\TankGame\Obstacle</Filter>
+    </ClInclude>
+    <ClInclude Include="User\PostObstacle.h">
+      <Filter>Application\User\Final\TankGame\Obstacle</Filter>
+    </ClInclude>
+    <ClInclude Include="User\SongSelectScene.h">
+      <Filter>Application\User\Final\Scenes for Final\SongSelectionScene</Filter>
+    </ClInclude>
+    <ClInclude Include="User\MusicScene.h">
+      <Filter>Application\User\Final\Scenes for Final\SongScene</Filter>
+    </ClInclude>
+    <ClInclude Include="User\TitleMenu.h">
+      <Filter>Application\User\Final\UI for Final\Title</Filter>
+    </ClInclude>
+    <ClInclude Include="User\GoToSongSelect.h">
+      <Filter>Application\User\Final\UI for Final\MenuItems</Filter>
+    </ClInclude>
+    <ClInclude Include="User\GoToTankGame.h">
+      <Filter>Application\User\Final\UI for Final\MenuItems</Filter>
+    </ClInclude>
+    <ClInclude Include="User\BeatCameraBehavior.h">
+      <Filter>Application\User\CameraControl\BeatCameraBehavior</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\GoBackSign.h">
+      <Filter>Application\User\Final\UI for Final\GoBack</Filter>
+    </ClInclude>
+    <ClInclude Include="User\TitleScene.h">
+      <Filter>Application\User\Final\Scenes for Final\TitleScene</Filter>
+    </ClInclude>
+    <ClInclude Include="User\ControlsScene.h">
+      <Filter>Application\User\Final\Scenes for Final\ControlsScene</Filter>
+    </ClInclude>
+    <ClInclude Include="User\GoToControls.h">
+      <Filter>Application\User\Final\UI for Final\MenuItems</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\PauseMenu.h">
+      <Filter>Application\User\Final\UI for Final\PauseMenu</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Paused.h">
+      <Filter>Application\User\Final\UI for Final\PauseMenu\PauseMode</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\Unpaused.h">
+      <Filter>Application\User\Final\UI for Final\PauseMenu\PauseMode</Filter>
+    </ClInclude>
+    <ClInclude Include="Ketchup\PauseMode.h">
+      <Filter>Application\User\Final\UI for Final\PauseMenu\PauseMode</Filter>
+    </ClInclude>
+    <ClInclude Include="BattleScene.h">
+      <Filter>Application\User\fight-game</Filter>
+    </ClInclude>
+    <ClInclude Include="BattleGameSettings.h">
+      <Filter>Application\User\fight-game</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="..\dist\GLFW\lib\GLFW_Debug.lib">
+      <Filter>_Libs\GLFW\lib</Filter>
+    </Library>
+    <Library Include="..\dist\SB6\lib\sb6_Debug.lib">
+      <Filter>_Libs\SB6\lib</Filter>
+    </Library>
+    <Library Include="..\dist\File\lib\File_Debug.lib">
+      <Filter>_Libs\File\lib</Filter>
+    </Library>
+    <Library Include="..\dist\Math\lib\MathEngine_Debug.lib">
+      <Filter>_Libs\Math\lib</Filter>
+    </Library>
+    <Library Include="..\dist\AzulCore\lib\AzulCore_Debug.lib">
+      <Filter>_Libs\AzulCore\lib</Filter>
+    </Library>
+    <Library Include="..\dist\irrKlang\lib\irrKlang.lib">
+      <Filter>_Libs\irrKlang\lib</Filter>
+    </Library>
+    <Library Include="..\dist\midifile\lib\midifile.lib">
+      <Filter>_Libs\midifile\lib</Filter>
+    </Library>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Ketchup\Ketchup.cpp">
+      <Filter>Application\Ketchup</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\CameraManager.cpp">
+      <Filter>Application\Ketchup\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\GameObject.cpp">
+      <Filter>Application\Ketchup\GameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="User\DemoScene.cpp">
+      <Filter>Application\User\DemoGame\DemoScene</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\Scene.cpp">
+      <Filter>Application\Ketchup\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\Updatable.cpp">
+      <Filter>Application\Ketchup\Updatable</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\Drawable.cpp">
+      <Filter>Application\Ketchup\Drawable</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\RegistrationBroker.cpp">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\TimeManager.cpp">
+      <Filter>Application\Ketchup\Time</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\Inputable.cpp">
+      <Filter>Application\Ketchup\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\AlarmManager.cpp">
+      <Filter>Application\Ketchup\Alarms</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\InputableManager.cpp">
+      <Filter>Application\Ketchup\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\DrawableManager.cpp">
+      <Filter>Application\Ketchup\Drawable</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\UpdatableManager.cpp">
+      <Filter>Application\Ketchup\Updatable</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\AlarmDeregistrationCommand.cpp">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Alarm</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\AlarmRegistrationCommand.cpp">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Alarm</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\DrawDeregistrationCommand.cpp">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\DrawRegistrationCommand.cpp">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\UpdateDeregistrationCommand.cpp">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Update</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\UpdateRegistrationCommand.cpp">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Update</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\InputDeregistrationCommand.cpp">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\InputRegistrationCommand.cpp">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\GameObjectDeregistrationCommand.cpp">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\GameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\GameObjectRegistrationCommand.cpp">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\GameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="User\Transform.cpp">
+      <Filter>Application\Ketchup\Entity\Transform</Filter>
+    </ClCompile>
+    <ClCompile Include="User\Entity.cpp">
+      <Filter>Application\Ketchup\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="User\BasicBullet.cpp">
+      <Filter>Application\User\Final\TankGame\Guns\BasicGun</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\Alarm.cpp">
+      <Filter>Application\Ketchup\Alarms</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\FreezeTime.cpp">
+      <Filter>Application\Ketchup\Time</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\SceneManager.cpp">
+      <Filter>Application\Ketchup\Scene\SceneManager</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\DefaultSceneUpdate.cpp">
+      <Filter>Application\Ketchup\Scene\SceneManager\SceneUpdateStrategy</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\SwapSceneUpdate.cpp">
+      <Filter>Application\Ketchup\Scene\SceneManager\SceneUpdateStrategy</Filter>
+    </ClCompile>
+    <ClCompile Include="User\CustomizeTankScene.cpp">
+      <Filter>Application\User\Final\TankGame\Scenes\Customize</Filter>
+    </ClCompile>
+    <ClCompile Include="User\CameraController.cpp">
+      <Filter>Application\User\CameraControl</Filter>
+    </ClCompile>
+    <ClCompile Include="User\BulletExpireAlarm.cpp">
+      <Filter>Application\User\Final\TankGame\Guns\BasicGun</Filter>
+    </ClCompile>
+    <ClCompile Include="User\WorldPlane.cpp">
+      <Filter>Application\User\DemoGame\WorldPlane</Filter>
+    </ClCompile>
+    <ClCompile Include="User\Tank.cpp">
+      <Filter>Application\User\Final\TankGame\Tank</Filter>
+    </ClCompile>
+    <ClCompile Include="User\TankController.cpp">
+      <Filter>Application\User\Final\TankGame\Tank\TankController</Filter>
+    </ClCompile>
+    <ClCompile Include="User\DemoAlarm.cpp">
+      <Filter>Application\User\DemoGame\DemoScene</Filter>
+    </ClCompile>
+    <ClCompile Include="User\BasicBulletFactory.cpp">
+      <Filter>Application\User\Final\TankGame\Guns\BasicGun</Filter>
+    </ClCompile>
+    <ClCompile Include="User\Gun.cpp">
+      <Filter>Application\User\Final\TankGame\Guns\Gun Base</Filter>
+    </ClCompile>
+    <ClCompile Include="User\FireGunCooldown.cpp">
+      <Filter>Application\User\Final\TankGame\Guns\Gun Base</Filter>
+    </ClCompile>
+    <ClCompile Include="User\BasicGun.cpp">
+      <Filter>Application\User\Final\TankGame\Guns\BasicGun</Filter>
+    </ClCompile>
+    <ClCompile Include="User\AimReticle.cpp">
+      <Filter>Application\User\Final\TankGame\Player\AimReticle</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\CollisionManager.cpp">
+      <Filter>Application\Ketchup\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\Collidable.cpp">
+      <Filter>Application\Ketchup\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\CollisionDeregistrationCommand.cpp">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\CollisionRegistrationCommand.cpp">
+      <Filter>Application\Ketchup\Scene\RegistrationBroker\SceneRegistrationCommands\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\CollidableGroup.cpp">
+      <Filter>Application\Ketchup\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\CollisionTestSelfCommand.cpp">
+      <Filter>Application\Ketchup\Collision\CollisionTestCommand</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\CollisionTestPairCommand.cpp">
+      <Filter>Application\Ketchup\Collision\CollisionTestCommand</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\InputKey.cpp">
+      <Filter>Application\Ketchup\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\KeyListener.cpp">
+      <Filter>Application\Ketchup\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="User\PlayerTankController.cpp">
+      <Filter>Application\User\Final\TankGame\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="User\BotUpdateTick.cpp">
+      <Filter>Application\User\Final\TankGame\Bots</Filter>
+    </ClCompile>
+    <ClCompile Include="User\BotFlock.cpp">
+      <Filter>Application\User\Final\TankGame\Bots\BotFlock</Filter>
+    </ClCompile>
+    <ClCompile Include="User\FlockerBotTankController.cpp">
+      <Filter>Application\User\Final\TankGame\Bots\BotFlock</Filter>
+    </ClCompile>
+    <ClCompile Include="User\DefaultBotTankController.cpp">
+      <Filter>Application\User\Final\TankGame\Bots\DefaultBot</Filter>
+    </ClCompile>
+    <ClCompile Include="User\BotTankControllerBase.cpp">
+      <Filter>Application\User\Final\TankGame\Bots</Filter>
+    </ClCompile>
+    <ClCompile Include="User\Rocket.cpp">
+      <Filter>Application\User\Final\TankGame\Guns\Rocket</Filter>
+    </ClCompile>
+    <ClCompile Include="User\RocketFactory.cpp">
+      <Filter>Application\User\Final\TankGame\Guns\Rocket</Filter>
+    </ClCompile>
+    <ClCompile Include="User\RocketGun.cpp">
+      <Filter>Application\User\Final\TankGame\Guns\Rocket</Filter>
+    </ClCompile>
+    <ClCompile Include="User\ClimbRocketBehavior.cpp">
+      <Filter>Application\User\Final\TankGame\Guns\Rocket\RocketBehaviors</Filter>
+    </ClCompile>
+    <ClCompile Include="User\AimRocketBehavior.cpp">
+      <Filter>Application\User\Final\TankGame\Guns\Rocket\RocketBehaviors</Filter>
+    </ClCompile>
+    <ClCompile Include="User\FireRocketBehavior.cpp">
+      <Filter>Application\User\Final\TankGame\Guns\Rocket\RocketBehaviors</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\BSphere.cpp">
+      <Filter>Application\Ketchup\Collision\CollisionVolume\BSphere</Filter>
+    </ClCompile>
+    <ClCompile Include="User\FollowCameraBehavior.cpp">
+      <Filter>Application\User\CameraControl\CameraBehavior</Filter>
+    </ClCompile>
+    <ClCompile Include="User\GodCameraBehavior.cpp">
+      <Filter>Application\User\CameraControl\CameraBehavior</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\Visualizer.cpp">
+      <Filter>Application\Ketchup\Tools\Visualizer</Filter>
+    </ClCompile>
+    <ClCompile Include="User\ScreenShaker.cpp">
+      <Filter>Application\User\CameraControl\ScreenShaker</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\ShowBSphereCommand.cpp">
+      <Filter>Application\Ketchup\Tools\Visualizer\VisualizerCommands</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\VisualizerCommand.cpp">
+      <Filter>Application\Ketchup\Tools\Visualizer\VisualizerCommands</Filter>
+    </ClCompile>
+    <ClCompile Include="User\DamageIndicator.cpp">
+      <Filter>Application\User\Final\TankGame\Player\DamageIndicator</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\KSprite.cpp">
+      <Filter>Application\Ketchup\2D\KSprite</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\HUD.cpp">
+      <Filter>Application\User\Final\TankGame\HUD</Filter>
+    </ClCompile>
+    <ClCompile Include="User\Gauge.cpp">
+      <Filter>Application\User\Final\TankGame\HUD\Gauge</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\ShaderManager.cpp">
+      <Filter>Application\Ketchup\Asset Managers\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\ImageManager.cpp">
+      <Filter>Application\Ketchup\Asset Managers\Image</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\ModelManager.cpp">
+      <Filter>Application\Ketchup\Asset Managers\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\TextureManager.cpp">
+      <Filter>Application\Ketchup\Asset Managers\Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\VisualizerCommandFactory.cpp">
+      <Filter>Application\Ketchup\Tools\Visualizer\VisualizerCommands</Filter>
+    </ClCompile>
+    <ClCompile Include="User\UIElement.cpp">
+      <Filter>Application\User\Final\TankGame\UIElement</Filter>
+    </ClCompile>
+    <ClCompile Include="User\SceneChangeTrigger.cpp">
+      <Filter>Application\User\Final\TankGame\SceneChangeTrigger</Filter>
+    </ClCompile>
+    <ClCompile Include="User\RotateTankController.cpp">
+      <Filter>Application\User\Final\TankGame\Scenes\Customize\TankControllers</Filter>
+    </ClCompile>
+    <ClCompile Include="User\LookAtCameraBehavior.cpp">
+      <Filter>Application\User\CameraControl\CameraBehavior</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\SpriteFont.cpp">
+      <Filter>Application\Ketchup\2D\Text</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\SpriteString.cpp">
+      <Filter>Application\Ketchup\2D\Text</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\FontManager.cpp">
+      <Filter>Application\Ketchup\Asset Managers\Font</Filter>
+    </ClCompile>
+    <ClCompile Include="User\TankCustomizer.cpp">
+      <Filter>Application\User\Final\TankGame\Scenes\Customize\TankCustomizer</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\ScreenLog.cpp">
+      <Filter>Application\Ketchup\Tools\ScreenLog</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\ScreenScale.cpp">
+      <Filter>Application\Ketchup\Tools\ScreenScale</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\Skybox.cpp">
+      <Filter>Application\Ketchup\Built-In Entities\Skybox</Filter>
+    </ClCompile>
+    <ClCompile Include="User\TankSpec.cpp">
+      <Filter>Application\User\Final\TankGame\Specs</Filter>
+    </ClCompile>
+    <ClCompile Include="User\StageScene.cpp">
+      <Filter>Application\User\Final\Scenes for Final\StageScene</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\Track.cpp">
+      <Filter>Application\User\Final\TankGame\Track</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\ShowPointCommand.cpp">
+      <Filter>Application\Ketchup\Tools\Visualizer\VisualizerCommands</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\EngineSettings.cpp">
+      <Filter>Application\Ketchup\EngineSettings</Filter>
+    </ClCompile>
+    <ClCompile Include="User\main.cpp">
+      <Filter>Application\User</Filter>
+    </ClCompile>
+    <ClCompile Include="User\TutorialGameSettings.cpp">
+      <Filter>Application\User\DemoGame\GameSettings</Filter>
+    </ClCompile>
+    <ClCompile Include="User\TrackDefiner.cpp">
+      <Filter>Application\User\Final\TankGame\Track\Definer</Filter>
+    </ClCompile>
+    <ClCompile Include="User\TrackPointAlarm.cpp">
+      <Filter>Application\User\Final\TankGame\Track\Definer</Filter>
+    </ClCompile>
+    <ClCompile Include="User\TrackBuilder.cpp">
+      <Filter>Application\User\Final\TankGame\Track\Builder</Filter>
+    </ClCompile>
+    <ClCompile Include="User\GameSettings.cpp">
+      <Filter>Application\User\Final\Settings for Final</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\SoundManager.cpp">
+      <Filter>Application\Ketchup\Sound\SoundManager</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\AABB.cpp">
+      <Filter>Application\Ketchup\Collision\CollisionVolume\BBox</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\ShowAABBCommand.cpp">
+      <Filter>Application\Ketchup\Tools\Visualizer\VisualizerCommands</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\OBB.cpp">
+      <Filter>Application\Ketchup\Collision\CollisionVolume\BBox</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\ShowOBBCommand.cpp">
+      <Filter>Application\Ketchup\Tools\Visualizer\VisualizerCommands</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\ShowPipeCommand.cpp">
+      <Filter>Application\Ketchup\Tools\Visualizer\VisualizerCommands</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\TerrainManager.cpp">
+      <Filter>Application\Ketchup\Asset Managers\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\Terrain.cpp">
+      <Filter>Application\Ketchup\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\SceneTerrainManager.cpp">
+      <Filter>Application\Ketchup\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\CollisionTestTerrainCommand.cpp">
+      <Filter>Application\Ketchup\Collision\CollisionTestCommand</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\TerrainIterator.cpp">
+      <Filter>Application\Ketchup\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\TerrainRect.cpp">
+      <Filter>Application\Ketchup\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\KMath.cpp">
+      <Filter>Application\Ketchup\Tools\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\Line.cpp">
+      <Filter>Application\Ketchup\Tools\Math\Line</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\Plane.cpp">
+      <Filter>Application\Ketchup\Tools\Math\Plane</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\UIWidget.cpp">
+      <Filter>Application\Ketchup\2D\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\UICanvas.cpp">
+      <Filter>Application\Ketchup\2D\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\UIBase.cpp">
+      <Filter>Application\Ketchup\2D\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\SelectorList.cpp">
+      <Filter>Application\Ketchup\2D\UI\Built in Widgets\SelectorList</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\SelectorListItem.cpp">
+      <Filter>Application\Ketchup\2D\UI\Built in Widgets\SelectorList</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\SceneSelectorItem.cpp">
+      <Filter>Application\Ketchup\2D\UI\Built in Widgets\SelectorList\SceneSelectorItem</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\SpriteDisplay.cpp">
+      <Filter>Application\Ketchup\2D\UI\Built in Widgets\SpriteDisplay</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\GameReportScene.cpp">
+      <Filter>Application\Ketchup Beat!\Report</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\MidiReader.cpp">
+      <Filter>Application\Ketchup Beat!\Gameplay\Song Loading</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\GameSongFinishedBehavior.cpp">
+      <Filter>Application\Ketchup Beat!\Song</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\MusicGameSettings.cpp">
+      <Filter>Application\Ketchup Beat!\Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\MusicScoreManager.cpp">
+      <Filter>Application\Ketchup Beat!\ScoreManager</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\Lane.cpp">
+      <Filter>Application\Ketchup Beat!\Gameplay\Gameplay Objects</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\Note.cpp">
+      <Filter>Application\Ketchup Beat!\Gameplay\Gameplay Objects\Notes</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\PressNote.cpp">
+      <Filter>Application\Ketchup Beat!\Gameplay\Gameplay Objects\Notes</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\ReleaseNote.cpp">
+      <Filter>Application\Ketchup Beat!\Gameplay\Gameplay Objects\Notes</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\ReportScene.cpp">
+      <Filter>Application\Ketchup Beat!\Report</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\ScoreReport.cpp">
+      <Filter>Application\Ketchup Beat!\Report</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\SongPlayer.cpp">
+      <Filter>Application\Ketchup Beat!\Song</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\SongMetadata.cpp">
+      <Filter>Application\Ketchup Beat!\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\SongSelectorItem.cpp">
+      <Filter>Application\Ketchup Beat!\Menus\SongSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\SongLibrary.cpp">
+      <Filter>Application\Ketchup Beat!\Menus\SongSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="Beat\MetaDisplay.cpp">
+      <Filter>Application\Ketchup Beat!\Menus\Displays</Filter>
+    </ClCompile>
+    <ClCompile Include="User\InputDelayAlarm.cpp">
+      <Filter>Application\Ketchup Beat!\Menus\SongSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\RotatingSkybox.cpp">
+      <Filter>Application\Ketchup\Built-In Entities\Skybox</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\Wall.cpp">
+      <Filter>Application\Ketchup\Built-In Entities\Wall</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\BBox.cpp">
+      <Filter>Application\Ketchup\Collision\CollisionVolume\BBox</Filter>
+    </ClCompile>
+    <ClCompile Include="User\Obstacle.cpp">
+      <Filter>Application\User\Final\TankGame\Obstacle</Filter>
+    </ClCompile>
+    <ClCompile Include="User\PostObstacle.cpp">
+      <Filter>Application\User\Final\TankGame\Obstacle</Filter>
+    </ClCompile>
+    <ClCompile Include="User\SongSelectScene.cpp">
+      <Filter>Application\User\Final\Scenes for Final\SongSelectionScene</Filter>
+    </ClCompile>
+    <ClCompile Include="User\MusicScene.cpp">
+      <Filter>Application\User\Final\Scenes for Final\SongScene</Filter>
+    </ClCompile>
+    <ClCompile Include="User\TitleMenu.cpp">
+      <Filter>Application\User\Final\UI for Final\Title</Filter>
+    </ClCompile>
+    <ClCompile Include="User\GoToSongSelect.cpp">
+      <Filter>Application\User\Final\UI for Final\MenuItems</Filter>
+    </ClCompile>
+    <ClCompile Include="User\GoToTankGame.cpp">
+      <Filter>Application\User\Final\UI for Final\MenuItems</Filter>
+    </ClCompile>
+    <ClCompile Include="User\BeatCameraBehavior.cpp">
+      <Filter>Application\User\CameraControl\BeatCameraBehavior</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\GoBackSign.cpp">
+      <Filter>Application\User\Final\UI for Final\GoBack</Filter>
+    </ClCompile>
+    <ClCompile Include="User\TitleScene.cpp">
+      <Filter>Application\User\Final\Scenes for Final\TitleScene</Filter>
+    </ClCompile>
+    <ClCompile Include="User\ControlsScene.cpp">
+      <Filter>Application\User\Final\Scenes for Final\ControlsScene</Filter>
+    </ClCompile>
+    <ClCompile Include="User\GoToControls.cpp">
+      <Filter>Application\User\Final\UI for Final\MenuItems</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\PauseMenu.cpp">
+      <Filter>Application\User\Final\UI for Final\PauseMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\Paused.cpp">
+      <Filter>Application\User\Final\UI for Final\PauseMenu\PauseMode</Filter>
+    </ClCompile>
+    <ClCompile Include="Ketchup\Unpaused.cpp">
+      <Filter>Application\User\Final\UI for Final\PauseMenu\PauseMode</Filter>
+    </ClCompile>
+    <ClCompile Include="BattleScene.cpp">
+      <Filter>Application\User\fight-game</Filter>
+    </ClCompile>
+    <ClCompile Include="BattleGameSettings.cpp">
+      <Filter>Application\User\fight-game</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Doc\Ketchup.cd">
+      <Filter>Application\Doc</Filter>
+    </None>
+    <None Include="..\Doc\SceneManager.cd">
+      <Filter>Application\Doc</Filter>
+    </None>
+    <None Include="..\Doc\GameObjects.cd">
+      <Filter>Application\Doc</Filter>
+    </None>
+    <None Include="..\Doc\Alarms.cd">
+      <Filter>Application\Doc</Filter>
+    </None>
+    <None Include="..\Doc\Input.cd">
+      <Filter>Application\Doc</Filter>
+    </None>
+    <None Include="Ketchup\tut_main.h">
+      <Filter>Application\Doc\Doxygen</Filter>
+    </None>
+    <None Include="..\dist\irrKlang\dll\ikpFlac.dll">
+      <Filter>_Libs\irrKlang\dll</Filter>
+    </None>
+    <None Include="..\dist\irrKlang\dll\ikpMP3.dll">
+      <Filter>_Libs\irrKlang\dll</Filter>
+    </None>
+    <None Include="..\dist\irrKlang\lib\irrKlang.exp">
+      <Filter>_Libs\irrKlang\lib</Filter>
+    </None>
+    <None Include="Gameplay.cd">
+      <Filter>Application\Doc\Ketchup Beat!</Filter>
+    </None>
+    <None Include="User\Timing.cd">
+      <Filter>Application\Doc\Ketchup Beat!</Filter>
+    </None>
+    <None Include="User\MapLoading.cd">
+      <Filter>Application\Doc\Ketchup Beat!</Filter>
+    </None>
+    <None Include="Ketchup\UI.cd">
+      <Filter>Application\Doc</Filter>
+    </None>
+    <None Include="Ketchup\SelectorList.cd">
+      <Filter>Application\Doc</Filter>
+    </None>
+    <None Include="Ketchup\Collision.cd">
+      <Filter>Application\Doc</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <CopyFileToFolders Include="..\dist\irrKlang\dll\irrKlang.dll">
+      <Filter>_Libs\irrKlang\dll</Filter>
+    </CopyFileToFolders>
+  </ItemGroup>
+</Project>

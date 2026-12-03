@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="CollisionVolume">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAACAIgAEAAAAAAAAAAgABgAAAAAAA=</HashCode>
+      <FileName>Ketchup\CollisionVolume.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BSphere">
+    <Position X="2.25" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAIAAAIAAAEAAIgAAAAIAAAAAAAgADgAAgAAAA=</HashCode>
+      <FileName>Ketchup\BSphere.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BBox">
+    <Position X="0.5" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAAQJAAAAAACAIAAAAAAAAAAAAAABAAAAAhACQAAAg=</HashCode>
+      <FileName>Ketchup\BBox.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AABB">
+    <Position X="0.5" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAAAAAABAAAAAIgAAACAAAAAAAAgABgAFAAAAA=</HashCode>
+      <FileName>Ketchup\AABB.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OBB">
+    <Position X="2.5" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAIgAAAAAAAAQAAAkAhgAAAACAA=</HashCode>
+      <FileName>Ketchup\OBB.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

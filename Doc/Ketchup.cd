@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="TextureManager">
+    <Position X="4" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAAEAAAABABAAAAAAABAAAAAAAQAAgAAAAAEI=</HashCode>
+      <FileName>Ketchup\TextureManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ShaderManager">
+    <Position X="5.75" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAAAACAARAAAAAAAAAgAAAAAAAQAAgAAAAAEI=</HashCode>
+      <FileName>Ketchup\ShaderManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ModelManager">
+    <Position X="2.25" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAAAAAAQBAABAAAAAAAAAAAAAAQAAgAAAIAEI=</HashCode>
+      <FileName>Ketchup\ModelManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Ketchup">
+    <Position X="0.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAEAAgAAAAAwAAIAAAQAhAAAAAAAAAQAAAAEAQAEY=</HashCode>
+      <FileName>Ketchup\Ketchup.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CameraManager">
+    <Position X="4" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAgAAgAAgAAAAAAAACAAAAAAAAQAAgAAAgAEI=</HashCode>
+      <FileName>Ketchup\CameraManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SceneManager">
+    <Position X="2.25" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgACEAAAJAAAAEAgAAAAAAAAAAACIACASAAgAAAEAEY=</HashCode>
+      <FileName>Ketchup\SceneManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

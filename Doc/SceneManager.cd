@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="SceneManager">
+    <Position X="2.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgACEAAAJAAAAEAgAAAAAAAAAAACIACASAAgAAAEAEY=</HashCode>
+      <FileName>Ketchup\SceneManager.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="p_currScene" />
+      <Field Name="p_updateStrategy" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Scene">
+    <Position X="2.5" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAYAECAAAAAAAgAggABEACAAQAQBAACAAgBiwUACAgQ=</HashCode>
+      <FileName>Ketchup\Scene.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DefaultSceneUpdate">
+    <Position X="4.5" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAAAAAAAAAAAAAAAAAIAAAAAIAAAAAAgAAAAAAA=</HashCode>
+      <FileName>Ketchup\DefaultSceneUpdate.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SwapSceneUpdate">
+    <Position X="6.5" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAhAAAABAA=</HashCode>
+      <FileName>Ketchup\SwapSceneUpdate.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SceneUpdateStrategy">
+    <Position X="5.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAAAAAAAAAAAAAAAAEAAAAAAAAAIAAAAAAgAAAAAAA=</HashCode>
+      <FileName>Ketchup\SceneUpdateStrategy.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="NullScene" Collapsed="true">
+    <Position X="2.5" Y="12.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAIAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAiAAAAAAA=</HashCode>
+      <FileName>Ketchup\NullScene.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
